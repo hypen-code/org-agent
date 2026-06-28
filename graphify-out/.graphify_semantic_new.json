@@ -1,2377 +1,2393 @@
 {
   "nodes": [
     {
-      "id": "graphify_skill",
-      "label": "graphify Skill",
-      "file_type": "document",
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "graphify_pipeline",
-      "label": "graphify pipeline",
-      "file_type": "document",
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "graphify_detection",
-      "label": "File detection",
-      "file_type": "document",
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "graphify_ast_extraction",
-      "label": "AST structural extraction",
-      "file_type": "document",
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "graphify_semantic_extraction",
-      "label": "Semantic extraction",
-      "file_type": "document",
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "graphify_subagent_system",
-      "label": "Subagent-based extraction",
-      "file_type": "document",
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "graphify_community_detection",
-      "label": "Community detection",
-      "file_type": "document",
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "graphify_query_command",
-      "label": "graphify query command",
-      "file_type": "document",
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "graphify_path_command",
-      "label": "graphify path command",
-      "file_type": "document",
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "graphify_explain_command",
-      "label": "graphify explain command",
-      "file_type": "document",
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "graphify_outputs",
-      "label": "graphify outputs",
-      "file_type": "document",
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "graphify_html_output",
-      "label": "Interactive HTML visualization",
-      "file_type": "document",
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "graphify_json_output",
-      "label": "GraphRAG-ready JSON",
-      "file_type": "document",
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "graphify_graph_report",
-      "label": "GRAPH_REPORT.md",
-      "file_type": "document",
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "graphify_cache",
-      "label": "Extraction cache",
-      "file_type": "document",
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "graphify_honest_audit_trail",
-      "label": "Honest audit trail",
-      "file_type": "document",
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "ponytail_skill",
-      "label": "Ponytail Skill",
-      "file_type": "document",
-      "source_file": ".devin/skills/ponytail/SKILL.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "ponytail_lazy_mode",
-      "label": "Lazy mode",
-      "file_type": "document",
-      "source_file": ".devin/skills/ponytail/SKILL.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "ponytail_ladder",
-      "label": "Ponytail ladder",
-      "file_type": "document",
-      "source_file": ".devin/skills/ponytail/SKILL.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "ponytail_yagni",
-      "label": "YAGNI",
-      "file_type": "document",
-      "source_file": ".devin/skills/ponytail/SKILL.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "ponytail_stdlib",
-      "label": "Stdlib first",
-      "file_type": "document",
-      "source_file": ".devin/skills/ponytail/SKILL.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "ponytail_native",
-      "label": "Native platform first",
-      "file_type": "document",
-      "source_file": ".devin/skills/ponytail/SKILL.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "ponytail_review_skill",
-      "label": "Ponytail Review Skill",
-      "file_type": "document",
-      "source_file": ".devin/skills/ponytail-review/SKILL.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "ponytail_review_over_engineering",
-      "label": "Over-engineering review",
-      "file_type": "document",
-      "source_file": ".devin/skills/ponytail-review/SKILL.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "ponytail_audit_skill",
-      "label": "Ponytail Audit Skill",
-      "file_type": "document",
-      "source_file": ".devin/skills/ponytail-audit/SKILL.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "ponytail_audit_repo_wide",
-      "label": "Repo-wide audit",
-      "file_type": "document",
-      "source_file": ".devin/skills/ponytail-audit/SKILL.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "ponytail_debt_skill",
-      "label": "Ponytail Debt Skill",
-      "file_type": "document",
-      "source_file": ".devin/skills/ponytail-debt/SKILL.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "ponytail_debt_ledger",
-      "label": "Debt ledger",
-      "file_type": "document",
-      "source_file": ".devin/skills/ponytail-debt/SKILL.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "ponytail_gain_skill",
-      "label": "Ponytail Gain Skill",
-      "file_type": "document",
-      "source_file": ".devin/skills/ponytail-gain/SKILL.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "ponytail_gain_scoreboard",
-      "label": "Measured impact scoreboard",
-      "file_type": "document",
-      "source_file": ".devin/skills/ponytail-gain/SKILL.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "ponytail_help_skill",
-      "label": "Ponytail Help Skill",
-      "file_type": "document",
-      "source_file": ".devin/skills/ponytail-help/SKILL.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
       "id": "org_agent",
       "label": "org-agent",
       "file_type": "document",
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "project",
+      "source": "README.md"
     },
     {
-      "id": "enterprise_ai_assistant",
-      "label": "Enterprise AI Assistant",
+      "id": "README",
+      "label": "README.md",
       "file_type": "document",
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "document",
+      "source": "README.md"
     },
     {
-      "id": "architecture_streamlit_ui",
-      "label": "Streamlit UI",
+      "id": "architecture_doc",
+      "label": "architecture.md",
       "file_type": "document",
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "document",
+      "source": "docs/architecture.md"
     },
     {
-      "id": "architecture_fastapi",
-      "label": "FastAPI async backend",
+      "id": "decisions_doc",
+      "label": "decisions.md",
       "file_type": "document",
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "document",
+      "source": "docs/decisions.md"
     },
     {
-      "id": "architecture_langgraph_supervisor",
-      "label": "LangGraph Supervisor StateGraph",
+      "id": "functionality_doc",
+      "label": "functionality.md",
       "file_type": "document",
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "document",
+      "source": "docs/functionality.md"
     },
     {
-      "id": "architecture_pinecone",
-      "label": "Pinecone hybrid retrieval",
+      "id": "requirement_doc",
+      "label": "requirement.txt",
       "file_type": "document",
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "document",
+      "source": "docs/requirement.txt"
     },
     {
-      "id": "architecture_postgres",
-      "label": "Postgres checkpointing",
+      "id": "research_doc",
+      "label": "research.md",
       "file_type": "document",
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "document",
+      "source": "docs/research.md"
     },
     {
-      "id": "architecture_langsmith",
-      "label": "LangSmith observability",
-      "file_type": "document",
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "architecture_rbac",
-      "label": "RBAC",
-      "file_type": "document",
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "architecture_supervisor_agent",
+      "id": "supervisor_agent",
       "label": "Supervisor Agent",
       "file_type": "document",
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "agent",
+      "source": "README.md"
     },
     {
-      "id": "architecture_retrieval_agent",
+      "id": "retrieval_agent",
       "label": "Retrieval Agent",
       "file_type": "document",
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "agent",
+      "source": "README.md"
     },
     {
-      "id": "architecture_research_agent",
+      "id": "research_agent",
       "label": "Research Agent",
       "file_type": "document",
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "agent",
+      "source": "README.md"
     },
     {
-      "id": "architecture_response_agent",
+      "id": "response_agent",
       "label": "Response Agent",
       "file_type": "document",
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "agent",
+      "source": "README.md"
     },
     {
-      "id": "architecture_knowledge_search_tool",
-      "label": "Knowledge Search Tool",
-      "file_type": "document",
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "architecture_mcp_server",
-      "label": "MCP server",
-      "file_type": "document",
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "architecture_python_analysis_tool",
-      "label": "Python Analysis Tool",
-      "file_type": "document",
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "architecture_hitl_approval",
+      "id": "hitl_approval_node",
       "label": "HITL approval node",
       "file_type": "document",
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "agent",
+      "source": "README.md"
     },
     {
-      "id": "architecture_agent_activity_panel",
-      "label": "Agent Activity Panel",
-      "file_type": "document",
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "architecture_sse_streaming",
-      "label": "SSE streaming",
-      "file_type": "document",
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "architecture_rate_limiting",
-      "label": "Rate limiting",
-      "file_type": "document",
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "architecture_guardrails",
-      "label": "Guardrails",
-      "file_type": "document",
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "architecture_llm_access",
-      "label": "LLM access via LiteLLM/OpenRouter/Gemini",
-      "file_type": "document",
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "architecture_gemini_3_flash",
-      "label": "Gemini 3 Flash",
-      "file_type": "document",
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "architecture_gemini_2_5_flash",
-      "label": "Gemini 2.5 Flash",
-      "file_type": "document",
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "architecture_gemini_3_pro",
-      "label": "Gemini 3 Pro",
-      "file_type": "document",
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "architecture_docker_compose",
-      "label": "Docker Compose",
-      "file_type": "document",
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "decisions_adr_001",
-      "label": "ADR-001 LLM via LiteLLM/OpenRouter/Gemini",
-      "file_type": "document",
-      "source_file": "docs/decisions.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "decisions_adr_002",
-      "label": "ADR-002 LangGraph supervisor multi-agent",
-      "file_type": "document",
-      "source_file": "docs/decisions.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "rationale": "Rationale: Hand-built graph gives state and observability control"
-    },
-    {
-      "id": "decisions_adr_003",
-      "label": "ADR-003 RLM depth-1 implementation",
-      "file_type": "document",
-      "source_file": "docs/decisions.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "rationale": "Rationale: Depth-1 RLM avoids context overflow and bounds cost"
-    },
-    {
-      "id": "decisions_adr_004",
-      "label": "ADR-004 Pinecone hybrid retrieval with hosted rerank",
-      "file_type": "document",
-      "source_file": "docs/decisions.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "decisions_adr_005",
-      "label": "ADR-005 Postgres persistence",
-      "file_type": "document",
-      "source_file": "docs/decisions.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "decisions_adr_006",
-      "label": "ADR-006 RBAC at tool boundary",
-      "file_type": "document",
-      "source_file": "docs/decisions.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "decisions_adr_008",
-      "label": "ADR-008 Lightweight guardrails",
-      "file_type": "document",
-      "source_file": "docs/decisions.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "decisions_adr_009",
-      "label": "ADR-009 Token-bucket rate limiting",
-      "file_type": "document",
-      "source_file": "docs/decisions.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "decisions_adr_012",
-      "label": "ADR-012 uv + Python 3.11 + minimal Streamlit",
-      "file_type": "document",
-      "source_file": "docs/decisions.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "functionality_auth_roles",
-      "label": "Authentication & roles",
-      "file_type": "document",
-      "source_file": "docs/functionality.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "functionality_chat_window",
-      "label": "Chat window",
-      "file_type": "document",
-      "source_file": "docs/functionality.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "functionality_agent_activity_panel",
-      "label": "Agent Activity Panel",
-      "file_type": "document",
-      "source_file": "docs/functionality.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "functionality_rag",
-      "label": "Retrieval Agent (RAG)",
-      "file_type": "document",
-      "source_file": "docs/functionality.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "functionality_rlm",
-      "label": "Research Agent (RLM)",
-      "file_type": "document",
-      "source_file": "docs/functionality.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "functionality_response_agent",
-      "label": "Response Agent",
-      "file_type": "document",
-      "source_file": "docs/functionality.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
-    },
-    {
-      "id": "functionality_knowledge_search",
+      "id": "knowledge_search_tool",
       "label": "Knowledge Search Tool",
       "file_type": "document",
-      "source_file": "docs/functionality.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "tool",
+      "source": "README.md"
     },
     {
-      "id": "functionality_python_analysis",
+      "id": "python_analysis_tool",
       "label": "Python Analysis Tool",
       "file_type": "document",
-      "source_file": "docs/functionality.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "tool",
+      "source": "README.md"
     },
     {
-      "id": "functionality_mcp_tools",
+      "id": "mcp_tools",
       "label": "MCP tools",
       "file_type": "document",
-      "source_file": "docs/functionality.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "tool",
+      "source": "README.md"
     },
     {
-      "id": "functionality_memory",
-      "label": "Memory",
+      "id": "mcp_server",
+      "label": "MCP server",
       "file_type": "document",
-      "source_file": "docs/functionality.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "tool",
+      "source": "README.md"
     },
     {
-      "id": "functionality_security_guardrails",
-      "label": "Security & guardrails",
+      "id": "fastapi",
+      "label": "FastAPI",
       "file_type": "document",
-      "source_file": "docs/functionality.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "infrastructure",
+      "source": "README.md"
     },
     {
-      "id": "requirement_objective",
-      "label": "AI Lead Technical Assessment objective",
+      "id": "streamlit_ui",
+      "label": "Streamlit UI",
       "file_type": "document",
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "infrastructure",
+      "source": "README.md"
     },
     {
-      "id": "requirement_streamlit_ui",
-      "label": "Streamlit UI requirement",
+      "id": "pinecone",
+      "label": "Pinecone",
       "file_type": "document",
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "infrastructure",
+      "source": "README.md"
     },
     {
-      "id": "requirement_agent_activity_panel",
-      "label": "Agent Activity Panel requirement",
+      "id": "postgres",
+      "label": "Postgres",
       "file_type": "document",
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "infrastructure",
+      "source": "README.md"
     },
     {
-      "id": "requirement_fastapi_backend",
-      "label": "FastAPI backend requirement",
+      "id": "langsmith",
+      "label": "LangSmith",
       "file_type": "document",
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "infrastructure",
+      "source": "README.md"
     },
     {
-      "id": "requirement_langgraph",
-      "label": "LangGraph requirement",
+      "id": "redis",
+      "label": "Redis",
       "file_type": "document",
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "infrastructure",
+      "source": "README.md"
     },
     {
-      "id": "requirement_rlm",
-      "label": "RLM requirement",
+      "id": "litellm",
+      "label": "LiteLLM",
       "file_type": "document",
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "infrastructure",
+      "source": "README.md"
     },
     {
-      "id": "requirement_hybrid_retrieval",
-      "label": "Hybrid retrieval requirement",
+      "id": "openrouter",
+      "label": "OpenRouter",
       "file_type": "document",
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "infrastructure",
+      "source": "README.md"
     },
     {
-      "id": "requirement_pinecone",
-      "label": "Pinecone requirement",
+      "id": "gemini_3_flash",
+      "label": "Gemini 3 Flash",
       "file_type": "document",
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "model",
+      "source": "README.md"
     },
     {
-      "id": "requirement_memory",
-      "label": "Memory requirement",
+      "id": "gemini_2_5_flash",
+      "label": "Gemini 2.5 Flash",
       "file_type": "document",
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "model",
+      "source": "README.md"
     },
     {
-      "id": "requirement_tools",
-      "label": "Tool calling requirement",
+      "id": "gemini_3_pro",
+      "label": "Gemini 3 Pro",
       "file_type": "document",
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "model",
+      "source": "README.md"
     },
     {
-      "id": "requirement_llm",
-      "label": "LLM requirement",
+      "id": "llama_text_embed_v2",
+      "label": "llama-text-embed-v2",
       "file_type": "document",
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "model",
+      "source": "README.md"
     },
     {
-      "id": "requirement_langsmith",
-      "label": "LangSmith observability requirement",
+      "id": "pinecone_sparse_english_v0",
+      "label": "pinecone-sparse-english-v0",
       "file_type": "document",
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "model",
+      "source": "README.md"
     },
     {
-      "id": "requirement_security",
-      "label": "Security requirements",
+      "id": "bge_reranker_v2_m3",
+      "label": "bge-reranker-v2-m3",
       "file_type": "document",
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "model",
+      "source": "README.md"
     },
     {
-      "id": "requirement_auth_rbac",
-      "label": "AuthN/AuthZ RBAC requirement",
+      "id": "langgraph_supervisor_multi_agent",
+      "label": "LangGraph supervisor multi-agent",
       "file_type": "document",
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "concept",
+      "source": "README.md"
     },
     {
-      "id": "requirement_rate_limiting",
-      "label": "Rate limiting requirement",
+      "id": "hybrid_rag",
+      "label": "Hybrid RAG",
       "file_type": "document",
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "concept",
+      "source": "README.md"
     },
     {
-      "id": "requirement_error_handling",
-      "label": "Error handling requirement",
+      "id": "hybrid_retrieval",
+      "label": "Hybrid retrieval",
       "file_type": "document",
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "concept",
+      "source": "README.md"
     },
     {
-      "id": "research_llm_selection",
-      "label": "LLM selection research",
+      "id": "rbac",
+      "label": "RBAC",
       "file_type": "document",
-      "source_file": "docs/research.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "concept",
+      "source": "README.md"
     },
     {
-      "id": "research_langgraph_orchestration",
-      "label": "LangGraph orchestration research",
+      "id": "token_bucket_ratelimit",
+      "label": "Token bucket rate limiting",
       "file_type": "document",
-      "source_file": "docs/research.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "concept",
+      "source": "README.md"
     },
     {
-      "id": "research_rlm_concept",
-      "label": "RLM concept",
+      "id": "input_guardrail",
+      "label": "Input guardrail",
       "file_type": "document",
-      "source_file": "docs/research.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "concept",
+      "source": "README.md"
     },
     {
-      "id": "research_retrieval_architecture",
-      "label": "Retrieval architecture research",
+      "id": "retrieved_content_guardrail",
+      "label": "Retrieved-content guardrail",
       "file_type": "document",
-      "source_file": "docs/research.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "concept",
+      "source": "README.md"
     },
     {
-      "id": "research_memory",
-      "label": "Memory research",
+      "id": "citation_groundedness_check",
+      "label": "Citation/groundedness check",
       "file_type": "document",
-      "source_file": "docs/research.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "concept",
+      "source": "README.md"
     },
     {
-      "id": "research_tools",
-      "label": "Tools research",
+      "id": "brand_safety_guardrail",
+      "label": "Brand-safety guardrail",
       "file_type": "document",
-      "source_file": "docs/research.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "concept",
+      "source": "README.md"
     },
     {
-      "id": "research_langsmith",
-      "label": "LangSmith observability research",
+      "id": "streaming_sse",
+      "label": "Streaming API via SSE",
       "file_type": "document",
-      "source_file": "docs/research.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "concept",
+      "source": "README.md"
     },
     {
-      "id": "research_security",
-      "label": "Security & guardrails research",
+      "id": "agent_activity_panel",
+      "label": "Agent Activity Panel",
       "file_type": "document",
-      "source_file": "docs/research.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "concept",
+      "source": "README.md"
     },
     {
-      "id": "research_rbac",
-      "label": "RBAC research",
+      "id": "feedback_loop",
+      "label": "Feedback loop",
       "file_type": "document",
-      "source_file": "docs/research.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "concept",
+      "source": "README.md"
     },
     {
-      "id": "research_rate_limiting",
-      "label": "Rate limiting research",
+      "id": "human_in_the_loop",
+      "label": "Human-in-the-loop",
       "file_type": "document",
-      "source_file": "docs/research.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "concept",
+      "source": "README.md"
     },
     {
-      "id": "research_error_handling",
-      "label": "Error handling research",
+      "id": "rlm_recursive_language_model",
+      "label": "Recursive Language Model",
       "file_type": "document",
-      "source_file": "docs/research.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "concept",
+      "source": "README.md"
     },
     {
-      "id": "research_async_streaming",
-      "label": "Async engineering & streaming",
+      "id": "depth_1_rlm",
+      "label": "Depth-1 RLM",
       "file_type": "document",
-      "source_file": "docs/research.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "concept",
+      "source": "README.md"
     },
     {
-      "id": "research_synthetic_data",
-      "label": "Synthetic data design",
+      "id": "context_as_data",
+      "label": "Context-as-data",
       "file_type": "document",
-      "source_file": "docs/research.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null
+      "type": "concept",
+      "source": "README.md"
+    },
+    {
+      "id": "metadata_only_planning",
+      "label": "Metadata-only planning",
+      "file_type": "document",
+      "type": "concept",
+      "source": "README.md"
+    },
+    {
+      "id": "map_reduce_subagents",
+      "label": "Map-reduce sub-agents",
+      "file_type": "document",
+      "type": "concept",
+      "source": "README.md"
+    },
+    {
+      "id": "python_search_plan",
+      "label": "Python-expressible search plan",
+      "file_type": "document",
+      "type": "concept",
+      "source": "README.md"
+    },
+    {
+      "id": "sandboxed_python",
+      "label": "Sandboxed Python",
+      "file_type": "document",
+      "type": "concept",
+      "source": "README.md"
+    },
+    {
+      "id": "async_postgres_saver",
+      "label": "AsyncPostgresSaver",
+      "file_type": "document",
+      "type": "concept",
+      "source": "README.md"
+    },
+    {
+      "id": "long_term_memory_store",
+      "label": "Long-term memory store",
+      "file_type": "document",
+      "type": "concept",
+      "source": "README.md"
+    },
+    {
+      "id": "thread_memory",
+      "label": "Thread memory",
+      "file_type": "document",
+      "type": "concept",
+      "source": "README.md"
+    },
+    {
+      "id": "namespaces_access_level",
+      "label": "Namespaces by access_level",
+      "file_type": "document",
+      "type": "concept",
+      "source": "README.md"
+    },
+    {
+      "id": "metadata_rbac_filter",
+      "label": "Metadata RBAC filter",
+      "file_type": "document",
+      "type": "concept",
+      "source": "README.md"
+    },
+    {
+      "id": "department_filter",
+      "label": "Department metadata filter",
+      "file_type": "document",
+      "type": "concept",
+      "source": "README.md"
+    },
+    {
+      "id": "document_attribution",
+      "label": "Document attribution",
+      "file_type": "document",
+      "type": "concept",
+      "source": "README.md"
+    },
+    {
+      "id": "synthetic_data",
+      "label": "Synthetic data",
+      "file_type": "document",
+      "type": "concept",
+      "source": "README.md"
+    },
+    {
+      "id": "docker_compose_artifact",
+      "label": "Docker Compose artifact",
+      "file_type": "document",
+      "type": "concept",
+      "source": "README.md"
+    },
+    {
+      "id": "hardcoded_auth_provider",
+      "label": "Hardcoded auth provider",
+      "file_type": "document",
+      "type": "concept",
+      "source": "README.md"
+    },
+    {
+      "id": "keycloak_ready_auth_interface",
+      "label": "Keycloak-ready auth interface",
+      "file_type": "document",
+      "type": "concept",
+      "source": "README.md"
+    },
+    {
+      "id": "viewer_role",
+      "label": "Viewer",
+      "file_type": "document",
+      "type": "role",
+      "source": "README.md"
+    },
+    {
+      "id": "analyst_role",
+      "label": "Analyst",
+      "file_type": "document",
+      "type": "role",
+      "source": "README.md"
+    },
+    {
+      "id": "administrator_role",
+      "label": "Administrator",
+      "file_type": "document",
+      "type": "role",
+      "source": "README.md"
+    },
+    {
+      "id": "streamlit_chat_streaming_req",
+      "label": "Requirement: Streamlit chat + streaming",
+      "file_type": "document",
+      "type": "requirement",
+      "source": "docs/requirement.txt"
+    },
+    {
+      "id": "agent_activity_panel_req",
+      "label": "Requirement: Agent Activity Panel",
+      "file_type": "document",
+      "type": "requirement",
+      "source": "docs/requirement.txt"
+    },
+    {
+      "id": "fastapi_async_exceptions_logging_req",
+      "label": "Requirement: FastAPI async + exceptions + structured logging",
+      "file_type": "document",
+      "type": "requirement",
+      "source": "docs/requirement.txt"
+    },
+    {
+      "id": "langgraph_multi_agent_req",
+      "label": "Requirement: LangGraph multi-agent",
+      "file_type": "document",
+      "type": "requirement",
+      "source": "docs/requirement.txt"
+    },
+    {
+      "id": "rlm_req",
+      "label": "Requirement: Recursive Language Model",
+      "file_type": "document",
+      "type": "requirement",
+      "source": "docs/requirement.txt"
+    },
+    {
+      "id": "hybrid_retrieval_pinecone_req",
+      "label": "Requirement: Hybrid retrieval on Pinecone",
+      "file_type": "document",
+      "type": "requirement",
+      "source": "docs/requirement.txt"
+    },
+    {
+      "id": "conversational_memory_req",
+      "label": "Requirement: Conversational memory",
+      "file_type": "document",
+      "type": "requirement",
+      "source": "docs/requirement.txt"
+    },
+    {
+      "id": "tools_knowledge_mcp_python_req",
+      "label": "Requirement: Knowledge Search, MCP, Python Analysis tools",
+      "file_type": "document",
+      "type": "requirement",
+      "source": "docs/requirement.txt"
+    },
+    {
+      "id": "llm_model_rationale_req",
+      "label": "Requirement: LLM model rationale",
+      "file_type": "document",
+      "type": "requirement",
+      "source": "docs/requirement.txt"
+    },
+    {
+      "id": "langsmith_observability_req",
+      "label": "Requirement: LangSmith observability",
+      "file_type": "document",
+      "type": "requirement",
+      "source": "docs/requirement.txt"
+    },
+    {
+      "id": "prompt_injection_validation_guardrails_req",
+      "label": "Requirement: Prompt injection / input validation / guardrails",
+      "file_type": "document",
+      "type": "requirement",
+      "source": "docs/requirement.txt"
+    },
+    {
+      "id": "authn_rbac_req",
+      "label": "Requirement: AuthN + RBAC",
+      "file_type": "document",
+      "type": "requirement",
+      "source": "docs/requirement.txt"
+    },
+    {
+      "id": "rate_limiting_req",
+      "label": "Requirement: Token bucket rate limiting",
+      "file_type": "document",
+      "type": "requirement",
+      "source": "docs/requirement.txt"
+    },
+    {
+      "id": "error_handling_req",
+      "label": "Requirement: Error handling",
+      "file_type": "document",
+      "type": "requirement",
+      "source": "docs/requirement.txt"
+    },
+    {
+      "id": "sample_documents_req",
+      "label": "Requirement: Sample documents",
+      "file_type": "document",
+      "type": "requirement",
+      "source": "docs/requirement.txt"
+    },
+    {
+      "id": "ADR-001",
+      "label": "ADR-001: LLM via LiteLLM \u2192 OpenRouter \u2192 Gemini",
+      "file_type": "document",
+      "type": "decision",
+      "source": "docs/decisions.md"
+    },
+    {
+      "id": "ADR-002",
+      "label": "ADR-002: LangGraph supervisor multi-agent",
+      "file_type": "document",
+      "type": "decision",
+      "source": "docs/decisions.md"
+    },
+    {
+      "id": "ADR-003",
+      "label": "ADR-003: RLM as depth-1 context-as-data",
+      "file_type": "document",
+      "type": "decision",
+      "source": "docs/decisions.md"
+    },
+    {
+      "id": "ADR-004",
+      "label": "ADR-004: Pinecone hybrid retrieval with hosted rerank",
+      "file_type": "document",
+      "type": "decision",
+      "source": "docs/decisions.md"
+    },
+    {
+      "id": "ADR-005",
+      "label": "ADR-005: Postgres persistence",
+      "file_type": "document",
+      "type": "decision",
+      "source": "docs/decisions.md"
+    },
+    {
+      "id": "ADR-006",
+      "label": "ADR-006: RBAC enforced at tool boundary",
+      "file_type": "document",
+      "type": "decision",
+      "source": "docs/decisions.md"
+    },
+    {
+      "id": "ADR-007",
+      "label": "ADR-007: Keycloak-ready auth interface",
+      "file_type": "document",
+      "type": "decision",
+      "source": "docs/decisions.md"
+    },
+    {
+      "id": "ADR-008",
+      "label": "ADR-008: Lightweight guardrails + LLM-as-judge",
+      "file_type": "document",
+      "type": "decision",
+      "source": "docs/decisions.md"
+    },
+    {
+      "id": "ADR-009",
+      "label": "ADR-009: Per-user token-bucket rate limiting",
+      "file_type": "document",
+      "type": "decision",
+      "source": "docs/decisions.md"
+    },
+    {
+      "id": "ADR-010",
+      "label": "ADR-010: Python Analysis in resource-limited subprocess",
+      "file_type": "document",
+      "type": "decision",
+      "source": "docs/decisions.md"
+    },
+    {
+      "id": "ADR-011",
+      "label": "ADR-011: Streaming via FastAPI SSE",
+      "file_type": "document",
+      "type": "decision",
+      "source": "docs/decisions.md"
+    },
+    {
+      "id": "ADR-012",
+      "label": "ADR-012: uv + Python 3.11+; minimal Streamlit",
+      "file_type": "document",
+      "type": "decision",
+      "source": "docs/decisions.md"
+    },
+    {
+      "id": "ADR-013",
+      "label": "ADR-013: Synthetic data + Docker Compose",
+      "file_type": "document",
+      "type": "decision",
+      "source": "docs/decisions.md"
     }
   ],
   "edges": [
     {
-      "source": "graphify_skill",
-      "target": "graphify_pipeline",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "graphify_pipeline",
-      "target": "graphify_detection",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "graphify_pipeline",
-      "target": "graphify_ast_extraction",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "graphify_pipeline",
-      "target": "graphify_semantic_extraction",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "graphify_semantic_extraction",
-      "target": "graphify_subagent_system",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "graphify_subagent_system",
-      "target": "graphify_cache",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "graphify_skill",
-      "target": "graphify_community_detection",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "graphify_skill",
-      "target": "graphify_query_command",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "graphify_skill",
-      "target": "graphify_path_command",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "graphify_skill",
-      "target": "graphify_explain_command",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "graphify_skill",
-      "target": "graphify_outputs",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "graphify_outputs",
-      "target": "graphify_html_output",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "graphify_outputs",
-      "target": "graphify_json_output",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "graphify_outputs",
-      "target": "graphify_graph_report",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "graphify_skill",
-      "target": "graphify_honest_audit_trail",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "graphify_detection",
-      "target": "graphify_ast_extraction",
-      "relation": "conceptually_related_to",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "graphify_semantic_extraction",
-      "target": "graphify_honest_audit_trail",
-      "relation": "conceptually_related_to",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "ponytail_skill",
-      "target": "ponytail_lazy_mode",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".devin/skills/ponytail/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "ponytail_skill",
-      "target": "ponytail_ladder",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".devin/skills/ponytail/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "ponytail_ladder",
-      "target": "ponytail_yagni",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".devin/skills/ponytail/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "ponytail_ladder",
-      "target": "ponytail_stdlib",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".devin/skills/ponytail/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "ponytail_ladder",
-      "target": "ponytail_native",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".devin/skills/ponytail/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "ponytail_skill",
-      "target": "ponytail_review_skill",
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".devin/skills/ponytail/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "ponytail_review_skill",
-      "target": "ponytail_review_over_engineering",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".devin/skills/ponytail-review/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "ponytail_audit_skill",
-      "target": "ponytail_audit_repo_wide",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".devin/skills/ponytail-audit/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "ponytail_debt_skill",
-      "target": "ponytail_debt_ledger",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".devin/skills/ponytail-debt/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "ponytail_gain_skill",
-      "target": "ponytail_gain_scoreboard",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".devin/skills/ponytail-gain/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "ponytail_review_over_engineering",
-      "target": "ponytail_audit_repo_wide",
-      "relation": "semantically_similar_to",
-      "confidence": "INFERRED",
-      "confidence_score": 0.85,
-      "source_file": ".devin/skills/ponytail-audit/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "org_agent",
-      "target": "enterprise_ai_assistant",
-      "relation": "conceptually_related_to",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "org_agent",
-      "target": "architecture_streamlit_ui",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "org_agent",
-      "target": "architecture_fastapi",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "org_agent",
-      "target": "architecture_langgraph_supervisor",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "org_agent",
-      "target": "architecture_pinecone",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "org_agent",
-      "target": "architecture_postgres",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "org_agent",
-      "target": "architecture_langsmith",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "org_agent",
-      "target": "architecture_rbac",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "org_agent",
-      "target": "architecture_guardrails",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "org_agent",
-      "target": "architecture_rate_limiting",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "org_agent",
-      "target": "architecture_docker_compose",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "architecture_langgraph_supervisor",
-      "target": "architecture_supervisor_agent",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "architecture_langgraph_supervisor",
-      "target": "architecture_retrieval_agent",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "architecture_langgraph_supervisor",
-      "target": "architecture_research_agent",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "architecture_langgraph_supervisor",
-      "target": "architecture_response_agent",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "architecture_langgraph_supervisor",
-      "target": "architecture_hitl_approval",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "architecture_retrieval_agent",
-      "target": "architecture_knowledge_search_tool",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "architecture_research_agent",
-      "target": "architecture_python_analysis_tool",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "architecture_research_agent",
-      "target": "architecture_mcp_server",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "architecture_fastapi",
-      "target": "architecture_sse_streaming",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "architecture_fastapi",
-      "target": "architecture_rate_limiting",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "architecture_fastapi",
-      "target": "architecture_guardrails",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "architecture_streamlit_ui",
-      "target": "architecture_agent_activity_panel",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "architecture_llm_access",
-      "target": "architecture_gemini_3_flash",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "architecture_llm_access",
-      "target": "architecture_gemini_2_5_flash",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "architecture_llm_access",
-      "target": "architecture_gemini_3_pro",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "architecture_guardrails",
-      "target": "architecture_rbac",
-      "relation": "conceptually_related_to",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "architecture_supervisor_agent",
-      "target": "architecture_retrieval_agent",
-      "relation": "conceptually_related_to",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "architecture_supervisor_agent",
-      "target": "architecture_research_agent",
-      "relation": "conceptually_related_to",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "architecture_supervisor_agent",
-      "target": "architecture_response_agent",
-      "relation": "conceptually_related_to",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "decisions_adr_001",
-      "target": "architecture_llm_access",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/decisions.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "decisions_adr_002",
-      "target": "architecture_langgraph_supervisor",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/decisions.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "decisions_adr_003",
-      "target": "architecture_research_agent",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/decisions.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "decisions_adr_004",
-      "target": "architecture_pinecone",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/decisions.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "decisions_adr_005",
-      "target": "architecture_postgres",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/decisions.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "decisions_adr_006",
-      "target": "architecture_rbac",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/decisions.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "decisions_adr_008",
-      "target": "architecture_guardrails",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/decisions.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "decisions_adr_009",
-      "target": "architecture_rate_limiting",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/decisions.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "decisions_adr_012",
-      "target": "architecture_streamlit_ui",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/decisions.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "functionality_auth_roles",
-      "target": "architecture_rbac",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/functionality.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "functionality_chat_window",
-      "target": "architecture_streamlit_ui",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/functionality.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "functionality_agent_activity_panel",
-      "target": "architecture_agent_activity_panel",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/functionality.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "functionality_rag",
-      "target": "architecture_retrieval_agent",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/functionality.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "functionality_rlm",
-      "target": "architecture_research_agent",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/functionality.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "functionality_response_agent",
-      "target": "architecture_response_agent",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/functionality.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "functionality_knowledge_search",
-      "target": "architecture_knowledge_search_tool",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/functionality.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "functionality_python_analysis",
-      "target": "architecture_python_analysis_tool",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/functionality.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "functionality_mcp_tools",
-      "target": "architecture_mcp_server",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/functionality.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "functionality_memory",
-      "target": "architecture_postgres",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/functionality.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "functionality_security_guardrails",
-      "target": "architecture_guardrails",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/functionality.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "requirement_objective",
+      "source": "README",
       "target": "org_agent",
-      "relation": "conceptually_related_to",
-      "confidence": "EXTRACTED",
+      "relation": "describes",
+      "evidence_type": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "README.md"
     },
     {
-      "source": "requirement_streamlit_ui",
-      "target": "architecture_streamlit_ui",
+      "source": "org_agent",
+      "target": "langgraph_supervisor_multi_agent",
       "relation": "implements",
-      "confidence": "EXTRACTED",
+      "evidence_type": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "README.md"
     },
     {
-      "source": "requirement_agent_activity_panel",
-      "target": "architecture_agent_activity_panel",
+      "source": "org_agent",
+      "target": "hybrid_rag",
       "relation": "implements",
-      "confidence": "EXTRACTED",
+      "evidence_type": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "README.md"
     },
     {
-      "source": "requirement_fastapi_backend",
-      "target": "architecture_fastapi",
+      "source": "org_agent",
+      "target": "rbac",
       "relation": "implements",
-      "confidence": "EXTRACTED",
+      "evidence_type": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "README.md"
     },
     {
-      "source": "requirement_langgraph",
-      "target": "architecture_langgraph_supervisor",
+      "source": "org_agent",
+      "target": "token_bucket_ratelimit",
       "relation": "implements",
-      "confidence": "EXTRACTED",
+      "evidence_type": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "README.md"
     },
     {
-      "source": "requirement_rlm",
-      "target": "architecture_research_agent",
+      "source": "org_agent",
+      "target": "streaming_sse",
       "relation": "implements",
-      "confidence": "EXTRACTED",
+      "evidence_type": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "README.md"
     },
     {
-      "source": "requirement_hybrid_retrieval",
-      "target": "architecture_pinecone",
+      "source": "org_agent",
+      "target": "async_postgres_saver",
+      "relation": "uses",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "org_agent",
+      "target": "langsmith",
+      "relation": "uses",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "langgraph_supervisor_multi_agent",
+      "target": "supervisor_agent",
+      "relation": "has_component",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "langgraph_supervisor_multi_agent",
+      "target": "retrieval_agent",
+      "relation": "has_component",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "langgraph_supervisor_multi_agent",
+      "target": "research_agent",
+      "relation": "has_component",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "langgraph_supervisor_multi_agent",
+      "target": "response_agent",
+      "relation": "has_component",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "supervisor_agent",
+      "target": "hitl_approval_node",
+      "relation": "routes_to",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "supervisor_agent",
+      "target": "retrieval_agent",
+      "relation": "routes_to",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "supervisor_agent",
+      "target": "research_agent",
+      "relation": "routes_to",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "supervisor_agent",
+      "target": "response_agent",
+      "relation": "routes_to",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "retrieval_agent",
+      "target": "knowledge_search_tool",
+      "relation": "uses",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "research_agent",
+      "target": "python_analysis_tool",
+      "relation": "uses",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "research_agent",
+      "target": "mcp_tools",
+      "relation": "uses",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "research_agent",
+      "target": "map_reduce_subagents",
       "relation": "implements",
-      "confidence": "EXTRACTED",
+      "evidence_type": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "README.md"
     },
     {
-      "source": "requirement_pinecone",
-      "target": "architecture_pinecone",
+      "source": "hybrid_rag",
+      "target": "knowledge_search_tool",
+      "relation": "implemented_by",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "hybrid_rag",
+      "target": "hybrid_retrieval",
+      "relation": "uses",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "hybrid_retrieval",
+      "target": "llama_text_embed_v2",
+      "relation": "uses",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "hybrid_retrieval",
+      "target": "pinecone_sparse_english_v0",
+      "relation": "uses",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "hybrid_retrieval",
+      "target": "bge_reranker_v2_m3",
+      "relation": "uses",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "hybrid_retrieval",
+      "target": "pinecone",
+      "relation": "runs_on",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "knowledge_search_tool",
+      "target": "pinecone",
+      "relation": "queries",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "rbac",
+      "target": "viewer_role",
+      "relation": "defines",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "rbac",
+      "target": "analyst_role",
+      "relation": "defines",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "rbac",
+      "target": "administrator_role",
+      "relation": "defines",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "rbac",
+      "target": "namespaces_access_level",
+      "relation": "uses",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "rbac",
+      "target": "metadata_rbac_filter",
+      "relation": "uses",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "rbac",
+      "target": "department_filter",
+      "relation": "uses",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "viewer_role",
+      "target": "knowledge_search_tool",
+      "relation": "allowed",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "analyst_role",
+      "target": "python_analysis_tool",
+      "relation": "allowed",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "analyst_role",
+      "target": "mcp_tools",
+      "relation": "allowed",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "administrator_role",
+      "target": "hitl_approval_node",
+      "relation": "triggers",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "token_bucket_ratelimit",
+      "target": "redis",
+      "relation": "optionally_uses",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "token_bucket_ratelimit",
+      "target": "fastapi",
+      "relation": "enforced_by",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "streaming_sse",
+      "target": "fastapi",
+      "relation": "implemented_by",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "streaming_sse",
+      "target": "streamlit_ui",
+      "relation": "consumed_by",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "agent_activity_panel",
+      "target": "streamlit_ui",
+      "relation": "displayed_in",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "agent_activity_panel",
+      "target": "streaming_sse",
+      "relation": "fed_by",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "async_postgres_saver",
+      "target": "postgres",
+      "relation": "uses",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "long_term_memory_store",
+      "target": "postgres",
+      "relation": "uses",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "thread_memory",
+      "target": "async_postgres_saver",
+      "relation": "implemented_by",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "feedback_loop",
+      "target": "streamlit_ui",
+      "relation": "provided_by",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "langsmith",
+      "target": "supervisor_agent",
+      "relation": "traces",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "langsmith",
+      "target": "knowledge_search_tool",
+      "relation": "traces",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "langsmith",
+      "target": "python_analysis_tool",
+      "relation": "traces",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "litellm",
+      "target": "openrouter",
+      "relation": "routes_to",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "openrouter",
+      "target": "gemini_3_flash",
+      "relation": "provides",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "openrouter",
+      "target": "gemini_2_5_flash",
+      "relation": "provides",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "openrouter",
+      "target": "gemini_3_pro",
+      "relation": "provides",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "gemini_3_flash",
+      "target": "supervisor_agent",
+      "relation": "used_by",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "gemini_3_pro",
+      "target": "research_agent",
+      "relation": "used_by",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "python_analysis_tool",
+      "target": "sandboxed_python",
+      "relation": "uses",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "mcp_tools",
+      "target": "mcp_server",
+      "relation": "calls",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "mcp_server",
+      "target": "fastapi",
+      "relation": "exposed_via",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "source": "research_agent",
+      "target": "rlm_recursive_language_model",
       "relation": "implements",
-      "confidence": "EXTRACTED",
+      "evidence_type": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "README.md"
     },
     {
-      "source": "requirement_memory",
-      "target": "architecture_postgres",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
+      "source": "rlm_recursive_language_model",
+      "target": "depth_1_rlm",
+      "relation": "manifested_as",
+      "evidence_type": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "README.md"
     },
     {
-      "source": "requirement_tools",
-      "target": "architecture_knowledge_search_tool",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
+      "source": "rlm_recursive_language_model",
+      "target": "context_as_data",
+      "relation": "uses",
+      "evidence_type": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "README.md"
     },
     {
-      "source": "requirement_tools",
-      "target": "architecture_mcp_server",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
+      "source": "rlm_recursive_language_model",
+      "target": "metadata_only_planning",
+      "relation": "uses",
+      "evidence_type": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "README.md"
     },
     {
-      "source": "requirement_tools",
-      "target": "architecture_python_analysis_tool",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
+      "source": "rlm_recursive_language_model",
+      "target": "python_search_plan",
+      "relation": "emits",
+      "evidence_type": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "README.md"
     },
     {
-      "source": "requirement_llm",
-      "target": "architecture_llm_access",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
+      "source": "rlm_recursive_language_model",
+      "target": "map_reduce_subagents",
+      "relation": "uses",
+      "evidence_type": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "README.md"
     },
     {
-      "source": "requirement_langsmith",
-      "target": "architecture_langsmith",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
+      "source": "research_agent",
+      "target": "document_attribution",
+      "relation": "produces",
+      "evidence_type": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "README.md"
     },
     {
-      "source": "requirement_security",
-      "target": "architecture_guardrails",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
+      "source": "response_agent",
+      "target": "citation_groundedness_check",
+      "relation": "performs",
+      "evidence_type": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "README.md"
     },
     {
-      "source": "requirement_auth_rbac",
-      "target": "architecture_rbac",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
+      "source": "response_agent",
+      "target": "brand_safety_guardrail",
+      "relation": "applies",
+      "evidence_type": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "README.md"
     },
     {
-      "source": "requirement_rate_limiting",
-      "target": "architecture_rate_limiting",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
+      "source": "fastapi",
+      "target": "input_guardrail",
+      "relation": "runs",
+      "evidence_type": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "README.md"
     },
     {
-      "source": "requirement_error_handling",
-      "target": "architecture_fastapi",
-      "relation": "implements",
-      "confidence": "EXTRACTED",
+      "source": "retrieval_agent",
+      "target": "retrieved_content_guardrail",
+      "relation": "runs",
+      "evidence_type": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/requirement.txt",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "README.md"
     },
     {
-      "source": "research_llm_selection",
-      "target": "architecture_llm_access",
-      "relation": "conceptually_related_to",
-      "confidence": "EXTRACTED",
+      "source": "synthetic_data",
+      "target": "pinecone",
+      "relation": "loaded_into",
+      "evidence_type": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/research.md",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "README.md"
     },
     {
-      "source": "research_langgraph_orchestration",
-      "target": "architecture_langgraph_supervisor",
-      "relation": "conceptually_related_to",
-      "confidence": "EXTRACTED",
+      "source": "docker_compose_artifact",
+      "target": "fastapi",
+      "relation": "includes",
+      "evidence_type": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/research.md",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "README.md"
     },
     {
-      "source": "research_rlm_concept",
-      "target": "architecture_research_agent",
-      "relation": "conceptually_related_to",
-      "confidence": "EXTRACTED",
+      "source": "docker_compose_artifact",
+      "target": "streamlit_ui",
+      "relation": "includes",
+      "evidence_type": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/research.md",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "README.md"
     },
     {
-      "source": "research_retrieval_architecture",
-      "target": "architecture_pinecone",
-      "relation": "conceptually_related_to",
-      "confidence": "EXTRACTED",
+      "source": "docker_compose_artifact",
+      "target": "postgres",
+      "relation": "includes",
+      "evidence_type": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/research.md",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "README.md"
     },
     {
-      "source": "research_memory",
-      "target": "architecture_postgres",
-      "relation": "conceptually_related_to",
-      "confidence": "EXTRACTED",
+      "source": "docker_compose_artifact",
+      "target": "redis",
+      "relation": "includes",
+      "evidence_type": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/research.md",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "README.md"
     },
     {
-      "source": "research_tools",
-      "target": "architecture_mcp_server",
-      "relation": "conceptually_related_to",
-      "confidence": "EXTRACTED",
+      "source": "hardcoded_auth_provider",
+      "target": "fastapi",
+      "relation": "used_by",
+      "evidence_type": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/research.md",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "README.md"
     },
     {
-      "source": "research_tools",
-      "target": "architecture_python_analysis_tool",
-      "relation": "conceptually_related_to",
-      "confidence": "EXTRACTED",
+      "source": "hardcoded_auth_provider",
+      "target": "keycloak_ready_auth_interface",
+      "relation": "hidden_behind",
+      "evidence_type": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/research.md",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "README.md"
     },
     {
-      "source": "research_langsmith",
-      "target": "architecture_langsmith",
-      "relation": "conceptually_related_to",
-      "confidence": "EXTRACTED",
+      "source": "architecture_doc",
+      "target": "org_agent",
+      "relation": "describes",
+      "evidence_type": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/research.md",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "docs/architecture.md"
     },
     {
-      "source": "research_security",
-      "target": "architecture_guardrails",
-      "relation": "conceptually_related_to",
-      "confidence": "EXTRACTED",
+      "source": "architecture_doc",
+      "target": "langgraph_supervisor_multi_agent",
+      "relation": "describes",
+      "evidence_type": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/research.md",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "docs/architecture.md"
     },
     {
-      "source": "research_rbac",
-      "target": "architecture_rbac",
-      "relation": "conceptually_related_to",
-      "confidence": "EXTRACTED",
+      "source": "architecture_doc",
+      "target": "fastapi",
+      "relation": "describes",
+      "evidence_type": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/research.md",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "docs/architecture.md"
     },
     {
-      "source": "research_rate_limiting",
-      "target": "architecture_rate_limiting",
-      "relation": "conceptually_related_to",
-      "confidence": "EXTRACTED",
+      "source": "architecture_doc",
+      "target": "streamlit_ui",
+      "relation": "describes",
+      "evidence_type": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/research.md",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "docs/architecture.md"
     },
     {
-      "source": "research_error_handling",
-      "target": "architecture_fastapi",
-      "relation": "conceptually_related_to",
-      "confidence": "EXTRACTED",
+      "source": "architecture_doc",
+      "target": "pinecone",
+      "relation": "describes",
+      "evidence_type": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/research.md",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "docs/architecture.md"
     },
     {
-      "source": "research_async_streaming",
-      "target": "architecture_sse_streaming",
-      "relation": "conceptually_related_to",
-      "confidence": "EXTRACTED",
+      "source": "architecture_doc",
+      "target": "postgres",
+      "relation": "describes",
+      "evidence_type": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "docs/research.md",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "docs/architecture.md"
     },
     {
-      "source": "graphify_query_command",
-      "target": "architecture_knowledge_search_tool",
+      "source": "supervisor_agent",
+      "target": "retrieval_agent",
+      "relation": "conditional_route_to",
+      "evidence_type": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/architecture.md"
+    },
+    {
+      "source": "supervisor_agent",
+      "target": "research_agent",
+      "relation": "conditional_route_to",
+      "evidence_type": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/architecture.md"
+    },
+    {
+      "source": "supervisor_agent",
+      "target": "response_agent",
+      "relation": "conditional_route_to",
+      "evidence_type": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/architecture.md"
+    },
+    {
+      "source": "retrieval_agent",
+      "target": "response_agent",
+      "relation": "feeds",
+      "evidence_type": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/architecture.md"
+    },
+    {
+      "source": "research_agent",
+      "target": "response_agent",
+      "relation": "feeds",
+      "evidence_type": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/architecture.md"
+    },
+    {
+      "source": "hitl_approval_node",
+      "target": "administrator_role",
+      "relation": "required_for",
+      "evidence_type": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/architecture.md"
+    },
+    {
+      "source": "async_postgres_saver",
+      "target": "langgraph_supervisor_multi_agent",
+      "relation": "checkpoints",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/architecture.md"
+    },
+    {
+      "source": "long_term_memory_store",
+      "target": "langgraph_supervisor_multi_agent",
+      "relation": "provides_memory",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/architecture.md"
+    },
+    {
+      "source": "functionality_doc",
+      "target": "streamlit_chat_streaming_req",
+      "relation": "traces_to",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/functionality.md"
+    },
+    {
+      "source": "functionality_doc",
+      "target": "agent_activity_panel_req",
+      "relation": "traces_to",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/functionality.md"
+    },
+    {
+      "source": "functionality_doc",
+      "target": "langgraph_multi_agent_req",
+      "relation": "traces_to",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/functionality.md"
+    },
+    {
+      "source": "functionality_doc",
+      "target": "rlm_req",
+      "relation": "traces_to",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/functionality.md"
+    },
+    {
+      "source": "functionality_doc",
+      "target": "hybrid_retrieval_pinecone_req",
+      "relation": "traces_to",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/functionality.md"
+    },
+    {
+      "source": "functionality_doc",
+      "target": "conversational_memory_req",
+      "relation": "traces_to",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/functionality.md"
+    },
+    {
+      "source": "functionality_doc",
+      "target": "tools_knowledge_mcp_python_req",
+      "relation": "traces_to",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/functionality.md"
+    },
+    {
+      "source": "functionality_doc",
+      "target": "langsmith_observability_req",
+      "relation": "traces_to",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/functionality.md"
+    },
+    {
+      "source": "functionality_doc",
+      "target": "prompt_injection_validation_guardrails_req",
+      "relation": "traces_to",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/functionality.md"
+    },
+    {
+      "source": "functionality_doc",
+      "target": "authn_rbac_req",
+      "relation": "traces_to",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/functionality.md"
+    },
+    {
+      "source": "functionality_doc",
+      "target": "rate_limiting_req",
+      "relation": "traces_to",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/functionality.md"
+    },
+    {
+      "source": "functionality_doc",
+      "target": "error_handling_req",
+      "relation": "traces_to",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/functionality.md"
+    },
+    {
+      "source": "streamlit_chat_streaming_req",
+      "target": "streamlit_ui",
+      "relation": "satisfied_by",
+      "evidence_type": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/functionality.md"
+    },
+    {
+      "source": "streamlit_chat_streaming_req",
+      "target": "streaming_sse",
+      "relation": "satisfied_by",
+      "evidence_type": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/functionality.md"
+    },
+    {
+      "source": "agent_activity_panel_req",
+      "target": "agent_activity_panel",
+      "relation": "satisfied_by",
+      "evidence_type": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/functionality.md"
+    },
+    {
+      "source": "langgraph_multi_agent_req",
+      "target": "langgraph_supervisor_multi_agent",
+      "relation": "satisfied_by",
+      "evidence_type": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/functionality.md"
+    },
+    {
+      "source": "rlm_req",
+      "target": "rlm_recursive_language_model",
+      "relation": "satisfied_by",
+      "evidence_type": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/functionality.md"
+    },
+    {
+      "source": "hybrid_retrieval_pinecone_req",
+      "target": "hybrid_retrieval",
+      "relation": "satisfied_by",
+      "evidence_type": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/functionality.md"
+    },
+    {
+      "source": "conversational_memory_req",
+      "target": "thread_memory",
+      "relation": "satisfied_by",
+      "evidence_type": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/functionality.md"
+    },
+    {
+      "source": "tools_knowledge_mcp_python_req",
+      "target": "knowledge_search_tool",
+      "relation": "satisfied_by",
+      "evidence_type": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/functionality.md"
+    },
+    {
+      "source": "tools_knowledge_mcp_python_req",
+      "target": "mcp_tools",
+      "relation": "satisfied_by",
+      "evidence_type": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/functionality.md"
+    },
+    {
+      "source": "tools_knowledge_mcp_python_req",
+      "target": "python_analysis_tool",
+      "relation": "satisfied_by",
+      "evidence_type": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/functionality.md"
+    },
+    {
+      "source": "langsmith_observability_req",
+      "target": "langsmith",
+      "relation": "satisfied_by",
+      "evidence_type": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/functionality.md"
+    },
+    {
+      "source": "prompt_injection_validation_guardrails_req",
+      "target": "input_guardrail",
+      "relation": "satisfied_by",
+      "evidence_type": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/functionality.md"
+    },
+    {
+      "source": "prompt_injection_validation_guardrails_req",
+      "target": "retrieved_content_guardrail",
+      "relation": "satisfied_by",
+      "evidence_type": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/functionality.md"
+    },
+    {
+      "source": "prompt_injection_validation_guardrails_req",
+      "target": "citation_groundedness_check",
+      "relation": "satisfied_by",
+      "evidence_type": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/functionality.md"
+    },
+    {
+      "source": "authn_rbac_req",
+      "target": "rbac",
+      "relation": "satisfied_by",
+      "evidence_type": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/functionality.md"
+    },
+    {
+      "source": "rate_limiting_req",
+      "target": "token_bucket_ratelimit",
+      "relation": "satisfied_by",
+      "evidence_type": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/functionality.md"
+    },
+    {
+      "source": "error_handling_req",
+      "target": "fastapi",
+      "relation": "satisfied_by",
+      "evidence_type": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/functionality.md"
+    },
+    {
+      "source": "sample_documents_req",
+      "target": "synthetic_data",
+      "relation": "satisfied_by",
+      "evidence_type": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/functionality.md"
+    },
+    {
+      "source": "requirement_doc",
+      "target": "streamlit_chat_streaming_req",
+      "relation": "specifies",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirement.txt"
+    },
+    {
+      "source": "requirement_doc",
+      "target": "agent_activity_panel_req",
+      "relation": "specifies",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirement.txt"
+    },
+    {
+      "source": "requirement_doc",
+      "target": "fastapi_async_exceptions_logging_req",
+      "relation": "specifies",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirement.txt"
+    },
+    {
+      "source": "requirement_doc",
+      "target": "langgraph_multi_agent_req",
+      "relation": "specifies",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirement.txt"
+    },
+    {
+      "source": "requirement_doc",
+      "target": "rlm_req",
+      "relation": "specifies",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirement.txt"
+    },
+    {
+      "source": "requirement_doc",
+      "target": "hybrid_retrieval_pinecone_req",
+      "relation": "specifies",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirement.txt"
+    },
+    {
+      "source": "requirement_doc",
+      "target": "conversational_memory_req",
+      "relation": "specifies",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirement.txt"
+    },
+    {
+      "source": "requirement_doc",
+      "target": "tools_knowledge_mcp_python_req",
+      "relation": "specifies",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirement.txt"
+    },
+    {
+      "source": "requirement_doc",
+      "target": "llm_model_rationale_req",
+      "relation": "specifies",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirement.txt"
+    },
+    {
+      "source": "requirement_doc",
+      "target": "langsmith_observability_req",
+      "relation": "specifies",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirement.txt"
+    },
+    {
+      "source": "requirement_doc",
+      "target": "prompt_injection_validation_guardrails_req",
+      "relation": "specifies",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirement.txt"
+    },
+    {
+      "source": "requirement_doc",
+      "target": "authn_rbac_req",
+      "relation": "specifies",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirement.txt"
+    },
+    {
+      "source": "requirement_doc",
+      "target": "rate_limiting_req",
+      "relation": "specifies",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirement.txt"
+    },
+    {
+      "source": "requirement_doc",
+      "target": "error_handling_req",
+      "relation": "specifies",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirement.txt"
+    },
+    {
+      "source": "requirement_doc",
+      "target": "sample_documents_req",
+      "relation": "specifies",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/requirement.txt"
+    },
+    {
+      "source": "llm_model_rationale_req",
+      "target": "ADR-001",
+      "relation": "satisfied_by",
+      "evidence_type": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/requirement.txt"
+    },
+    {
+      "source": "llm_model_rationale_req",
+      "target": "research_doc",
+      "relation": "documented_in",
+      "evidence_type": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/requirement.txt"
+    },
+    {
+      "source": "ADR-001",
+      "target": "litellm",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-001",
+      "target": "openrouter",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-001",
+      "target": "gemini_3_flash",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-001",
+      "target": "gemini_2_5_flash",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-001",
+      "target": "gemini_3_pro",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-002",
+      "target": "langgraph_supervisor_multi_agent",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-002",
+      "target": "supervisor_agent",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-003",
+      "target": "rlm_recursive_language_model",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-003",
+      "target": "depth_1_rlm",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-003",
+      "target": "metadata_only_planning",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-003",
+      "target": "map_reduce_subagents",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-004",
+      "target": "hybrid_retrieval",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-004",
+      "target": "llama_text_embed_v2",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-004",
+      "target": "pinecone_sparse_english_v0",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-004",
+      "target": "bge_reranker_v2_m3",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-004",
+      "target": "namespaces_access_level",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-005",
+      "target": "async_postgres_saver",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-005",
+      "target": "long_term_memory_store",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-005",
+      "target": "postgres",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-006",
+      "target": "rbac",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-006",
+      "target": "viewer_role",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-006",
+      "target": "analyst_role",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-006",
+      "target": "administrator_role",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-007",
+      "target": "hardcoded_auth_provider",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-007",
+      "target": "keycloak_ready_auth_interface",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-008",
+      "target": "input_guardrail",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-008",
+      "target": "retrieved_content_guardrail",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-008",
+      "target": "citation_groundedness_check",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-008",
+      "target": "brand_safety_guardrail",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-009",
+      "target": "token_bucket_ratelimit",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-009",
+      "target": "redis",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-010",
+      "target": "python_analysis_tool",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-010",
+      "target": "sandboxed_python",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-011",
+      "target": "streaming_sse",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-011",
+      "target": "agent_activity_panel",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-012",
+      "target": "streamlit_ui",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-013",
+      "target": "synthetic_data",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "ADR-013",
+      "target": "docker_compose_artifact",
+      "relation": "selects",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "decisions_doc",
+      "target": "ADR-001",
+      "relation": "contains",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "decisions_doc",
+      "target": "ADR-002",
+      "relation": "contains",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "decisions_doc",
+      "target": "ADR-003",
+      "relation": "contains",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "decisions_doc",
+      "target": "ADR-004",
+      "relation": "contains",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "decisions_doc",
+      "target": "ADR-005",
+      "relation": "contains",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "decisions_doc",
+      "target": "ADR-006",
+      "relation": "contains",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "decisions_doc",
+      "target": "ADR-007",
+      "relation": "contains",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "decisions_doc",
+      "target": "ADR-008",
+      "relation": "contains",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "decisions_doc",
+      "target": "ADR-009",
+      "relation": "contains",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "decisions_doc",
+      "target": "ADR-010",
+      "relation": "contains",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "decisions_doc",
+      "target": "ADR-011",
+      "relation": "contains",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "decisions_doc",
+      "target": "ADR-012",
+      "relation": "contains",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "decisions_doc",
+      "target": "ADR-013",
+      "relation": "contains",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "source": "research_doc",
+      "target": "rlm_recursive_language_model",
+      "relation": "describes",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/research.md"
+    },
+    {
+      "source": "research_doc",
+      "target": "depth_1_rlm",
+      "relation": "describes",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/research.md"
+    },
+    {
+      "source": "research_doc",
+      "target": "context_as_data",
+      "relation": "describes",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/research.md"
+    },
+    {
+      "source": "research_doc",
+      "target": "metadata_only_planning",
+      "relation": "describes",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/research.md"
+    },
+    {
+      "source": "research_doc",
+      "target": "map_reduce_subagents",
+      "relation": "describes",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/research.md"
+    },
+    {
+      "source": "research_doc",
+      "target": "hybrid_retrieval",
+      "relation": "describes",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/research.md"
+    },
+    {
+      "source": "research_doc",
+      "target": "rbac",
+      "relation": "describes",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/research.md"
+    },
+    {
+      "source": "research_doc",
+      "target": "token_bucket_ratelimit",
+      "relation": "describes",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/research.md"
+    },
+    {
+      "source": "research_doc",
+      "target": "langsmith",
+      "relation": "describes",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/research.md"
+    },
+    {
+      "source": "research_doc",
+      "target": "langgraph_supervisor_multi_agent",
+      "relation": "describes",
+      "evidence_type": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/research.md"
+    },
+    {
+      "source": "input_guardrail",
+      "target": "retrieved_content_guardrail",
       "relation": "semantically_similar_to",
-      "confidence": "INFERRED",
+      "evidence_type": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "cross-file"
+    },
+    {
+      "source": "thread_memory",
+      "target": "long_term_memory_store",
+      "relation": "semantically_similar_to",
+      "evidence_type": "INFERRED",
       "confidence_score": 0.75,
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "cross-file"
     },
     {
-      "source": "graphify_explain_command",
-      "target": "architecture_response_agent",
+      "source": "sandboxed_python",
+      "target": "human_in_the_loop",
       "relation": "semantically_similar_to",
-      "confidence": "INFERRED",
-      "confidence_score": 0.75,
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "graphify_community_detection",
-      "target": "architecture_research_agent",
-      "relation": "semantically_similar_to",
-      "confidence": "INFERRED",
+      "evidence_type": "INFERRED",
       "confidence_score": 0.65,
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "cross-file"
+    },
+    {
+      "source": "agent_activity_panel",
+      "target": "langsmith",
+      "relation": "semantically_similar_to",
+      "evidence_type": "INFERRED",
+      "confidence_score": 0.7,
+      "source_file": "cross-file"
+    },
+    {
+      "source": "docker_compose_artifact",
+      "target": "fastapi",
+      "relation": "semantically_similar_to",
+      "evidence_type": "INFERRED",
+      "confidence_score": 0.6,
+      "source_file": "cross-file"
     }
   ],
   "hyperedges": [
     {
-      "id": "graphify_pipeline_components",
-      "label": "graphify pipeline components",
+      "id": "he_rag_pipeline",
+      "label": "RAG request pipeline",
       "nodes": [
-        "graphify_detection",
-        "graphify_ast_extraction",
-        "graphify_semantic_extraction",
-        "graphify_subagent_system",
-        "graphify_cache"
+        "fastapi",
+        "input_guardrail",
+        "supervisor_agent",
+        "retrieval_agent",
+        "knowledge_search_tool",
+        "retrieved_content_guardrail",
+        "response_agent",
+        "citation_groundedness_check",
+        "streamlit_ui"
       ],
-      "relation": "participate_in",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "docs/architecture.md"
     },
     {
-      "id": "graphify_outputs_bundle",
-      "label": "graphify output formats",
+      "id": "he_rlm_pipeline",
+      "label": "RLM research pipeline",
       "nodes": [
-        "graphify_html_output",
-        "graphify_json_output",
-        "graphify_graph_report"
+        "supervisor_agent",
+        "research_agent",
+        "metadata_only_planning",
+        "map_reduce_subagents",
+        "python_analysis_tool",
+        "response_agent",
+        "agent_activity_panel"
       ],
-      "relation": "participate_in",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".devin/skills/graphify/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "docs/architecture.md"
     },
     {
-      "id": "ponytail_ladder_principles",
-      "label": "Ponytail ladder principles",
+      "id": "he_security_stack",
+      "label": "Defense-in-depth security stack",
       "nodes": [
-        "ponytail_yagni",
-        "ponytail_stdlib",
-        "ponytail_native"
+        "rbac",
+        "input_guardrail",
+        "retrieved_content_guardrail",
+        "citation_groundedness_check",
+        "brand_safety_guardrail",
+        "human_in_the_loop"
       ],
-      "relation": "participate_in",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".devin/skills/ponytail/SKILL.md",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "docs/decisions.md"
     },
     {
-      "id": "org_agent_multi_agent_team",
-      "label": "org-agent multi-agent team",
+      "id": "he_memory_stack",
+      "label": "Memory architecture",
       "nodes": [
-        "architecture_supervisor_agent",
-        "architecture_retrieval_agent",
-        "architecture_research_agent",
-        "architecture_response_agent"
+        "postgres",
+        "async_postgres_saver",
+        "thread_memory",
+        "long_term_memory_store",
+        "feedback_loop"
       ],
-      "relation": "participate_in",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "docs/architecture.md"
     },
     {
-      "id": "org_agent_llm_stack",
-      "label": "org-agent LLM stack",
+      "id": "he_llm_routing",
+      "label": "LLM routing chain",
       "nodes": [
-        "architecture_llm_access",
-        "architecture_gemini_3_flash",
-        "architecture_gemini_2_5_flash",
-        "architecture_gemini_3_pro"
+        "litellm",
+        "openrouter",
+        "gemini_3_flash",
+        "gemini_2_5_flash",
+        "gemini_3_pro"
       ],
-      "relation": "participate_in",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/architecture.md",
-      "source_location": null,
-      "weight": 1.0
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "id": "he_retrieval_stack",
+      "label": "Hybrid retrieval stack",
+      "nodes": [
+        "pinecone",
+        "llama_text_embed_v2",
+        "pinecone_sparse_english_v0",
+        "bge_reranker_v2_m3",
+        "namespaces_access_level",
+        "metadata_rbac_filter"
+      ],
+      "source_file": "docs/decisions.md"
+    },
+    {
+      "id": "he_agent_team",
+      "label": "LangGraph agent team",
+      "nodes": [
+        "langgraph_supervisor_multi_agent",
+        "supervisor_agent",
+        "retrieval_agent",
+        "research_agent",
+        "response_agent",
+        "hitl_approval_node"
+      ],
+      "source_file": "README.md"
+    },
+    {
+      "id": "he_requirements_coverage",
+      "label": "Requirements coverage",
+      "nodes": [
+        "requirement_doc",
+        "streamlit_chat_streaming_req",
+        "langgraph_multi_agent_req",
+        "rlm_req",
+        "hybrid_retrieval_pinecone_req",
+        "authn_rbac_req",
+        "langsmith_observability_req"
+      ],
+      "source_file": "docs/functionality.md"
     }
   ],
-  "input_tokens": 0,
-  "output_tokens": 0
+  "input_tokens": 21290,
+  "output_tokens": 16043
 }

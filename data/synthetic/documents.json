@@ -1,0 +1,422 @@
+[
+  {
+    "source_doc_id": "INC-PAY-001",
+    "title": "Payment failure on checkout-api (upstream gateway timeout)",
+    "department": "payments",
+    "document_type": "incident_report",
+    "access_level": "internal",
+    "access_level_num": 1,
+    "created_date": "2026-06-15",
+    "text": "Incident INC-PAY-001: Payment processing failures observed on checkout-api. Customers experienced declined transactions and elevated latency. Impact: ~19 minutes of degraded payment throughput, affecting roughly 4112 transactions. Root cause: upstream gateway timeout. Resolution: failover to standby checkout-api and remediation of the upstream gateway timeout. Follow-up: add alerting and capacity headroom to prevent recurrence."
+  },
+  {
+    "source_doc_id": "INC-PAY-002",
+    "title": "Payment failure on payment-gateway (expired TLS certificate)",
+    "department": "payments",
+    "document_type": "incident_report",
+    "access_level": "confidential",
+    "access_level_num": 2,
+    "created_date": "2026-05-06",
+    "text": "Incident INC-PAY-002: Payment processing failures observed on payment-gateway. Customers experienced declined transactions and elevated latency. Impact: ~45 minutes of degraded payment throughput, affecting roughly 1524 transactions. Root cause: expired TLS certificate. Resolution: failover to standby payment-gateway and remediation of the expired tls certificate. Follow-up: add alerting and capacity headroom to prevent recurrence."
+  },
+  {
+    "source_doc_id": "INC-PAY-003",
+    "title": "Payment failure on checkout-api (DB connection pool exhaustion)",
+    "department": "payments",
+    "document_type": "incident_report",
+    "access_level": "internal",
+    "access_level_num": 1,
+    "created_date": "2026-06-12",
+    "text": "Incident INC-PAY-003: Payment processing failures observed on checkout-api. Customers experienced declined transactions and elevated latency. Impact: ~7 minutes of degraded payment throughput, affecting roughly 3682 transactions. Root cause: DB connection pool exhaustion. Resolution: failover to standby checkout-api and remediation of the db connection pool exhaustion. Follow-up: add alerting and capacity headroom to prevent recurrence."
+  },
+  {
+    "source_doc_id": "INC-PAY-004",
+    "title": "Payment failure on checkout-api (upstream gateway timeout)",
+    "department": "payments",
+    "document_type": "incident_report",
+    "access_level": "internal",
+    "access_level_num": 1,
+    "created_date": "2025-09-13",
+    "text": "Incident INC-PAY-004: Payment processing failures observed on checkout-api. Customers experienced declined transactions and elevated latency. Impact: ~14 minutes of degraded payment throughput, affecting roughly 6973 transactions. Root cause: upstream gateway timeout. Resolution: failover to standby checkout-api and remediation of the upstream gateway timeout. Follow-up: add alerting and capacity headroom to prevent recurrence."
+  },
+  {
+    "source_doc_id": "INC-PAY-005",
+    "title": "Payment failure on settlement-worker (expired TLS certificate)",
+    "department": "payments",
+    "document_type": "incident_report",
+    "access_level": "internal",
+    "access_level_num": 1,
+    "created_date": "2025-08-30",
+    "text": "Incident INC-PAY-005: Payment processing failures observed on settlement-worker. Customers experienced declined transactions and elevated latency. Impact: ~19 minutes of degraded payment throughput, affecting roughly 206 transactions. Root cause: expired TLS certificate. Resolution: failover to standby settlement-worker and remediation of the expired tls certificate. Follow-up: add alerting and capacity headroom to prevent recurrence."
+  },
+  {
+    "source_doc_id": "INC-PAY-006",
+    "title": "Payment failure on settlement-worker (DB connection pool exhaustion)",
+    "department": "payments",
+    "document_type": "incident_report",
+    "access_level": "internal",
+    "access_level_num": 1,
+    "created_date": "2026-01-04",
+    "text": "Incident INC-PAY-006: Payment processing failures observed on settlement-worker. Customers experienced declined transactions and elevated latency. Impact: ~19 minutes of degraded payment throughput, affecting roughly 2647 transactions. Root cause: DB connection pool exhaustion. Resolution: failover to standby settlement-worker and remediation of the db connection pool exhaustion. Follow-up: add alerting and capacity headroom to prevent recurrence."
+  },
+  {
+    "source_doc_id": "INC-PAY-007",
+    "title": "Payment failure on ledger-service (upstream gateway timeout)",
+    "department": "payments",
+    "document_type": "incident_report",
+    "access_level": "internal",
+    "access_level_num": 1,
+    "created_date": "2026-05-06",
+    "text": "Incident INC-PAY-007: Payment processing failures observed on ledger-service. Customers experienced declined transactions and elevated latency. Impact: ~7 minutes of degraded payment throughput, affecting roughly 6324 transactions. Root cause: upstream gateway timeout. Resolution: failover to standby ledger-service and remediation of the upstream gateway timeout. Follow-up: add alerting and capacity headroom to prevent recurrence."
+  },
+  {
+    "source_doc_id": "INC-PAY-008",
+    "title": "Payment failure on ledger-service (expired TLS certificate)",
+    "department": "payments",
+    "document_type": "incident_report",
+    "access_level": "internal",
+    "access_level_num": 1,
+    "created_date": "2026-01-02",
+    "text": "Incident INC-PAY-008: Payment processing failures observed on ledger-service. Customers experienced declined transactions and elevated latency. Impact: ~40 minutes of degraded payment throughput, affecting roughly 4433 transactions. Root cause: expired TLS certificate. Resolution: failover to standby ledger-service and remediation of the expired tls certificate. Follow-up: add alerting and capacity headroom to prevent recurrence."
+  },
+  {
+    "source_doc_id": "INC-PAY-009",
+    "title": "Payment failure on settlement-worker (DB connection pool exhaustion)",
+    "department": "payments",
+    "document_type": "incident_report",
+    "access_level": "internal",
+    "access_level_num": 1,
+    "created_date": "2025-09-26",
+    "text": "Incident INC-PAY-009: Payment processing failures observed on settlement-worker. Customers experienced declined transactions and elevated latency. Impact: ~9 minutes of degraded payment throughput, affecting roughly 6301 transactions. Root cause: DB connection pool exhaustion. Resolution: failover to standby settlement-worker and remediation of the db connection pool exhaustion. Follow-up: add alerting and capacity headroom to prevent recurrence."
+  },
+  {
+    "source_doc_id": "INC-PAY-010",
+    "title": "Payment failure on ledger-service (upstream gateway timeout)",
+    "department": "payments",
+    "document_type": "incident_report",
+    "access_level": "internal",
+    "access_level_num": 1,
+    "created_date": "2025-08-10",
+    "text": "Incident INC-PAY-010: Payment processing failures observed on ledger-service. Customers experienced declined transactions and elevated latency. Impact: ~41 minutes of degraded payment throughput, affecting roughly 6025 transactions. Root cause: upstream gateway timeout. Resolution: failover to standby ledger-service and remediation of the upstream gateway timeout. Follow-up: add alerting and capacity headroom to prevent recurrence."
+  },
+  {
+    "source_doc_id": "INC-PAY-011",
+    "title": "Payment failure on checkout-api (expired TLS certificate)",
+    "department": "payments",
+    "document_type": "incident_report",
+    "access_level": "confidential",
+    "access_level_num": 2,
+    "created_date": "2026-06-04",
+    "text": "Incident INC-PAY-011: Payment processing failures observed on checkout-api. Customers experienced declined transactions and elevated latency. Impact: ~44 minutes of degraded payment throughput, affecting roughly 3833 transactions. Root cause: expired TLS certificate. Resolution: failover to standby checkout-api and remediation of the expired tls certificate. Follow-up: add alerting and capacity headroom to prevent recurrence."
+  },
+  {
+    "source_doc_id": "INC-PAY-012",
+    "title": "Payment failure on checkout-api (DB connection pool exhaustion)",
+    "department": "payments",
+    "document_type": "incident_report",
+    "access_level": "confidential",
+    "access_level_num": 2,
+    "created_date": "2026-02-28",
+    "text": "Incident INC-PAY-012: Payment processing failures observed on checkout-api. Customers experienced declined transactions and elevated latency. Impact: ~8 minutes of degraded payment throughput, affecting roughly 6327 transactions. Root cause: DB connection pool exhaustion. Resolution: failover to standby checkout-api and remediation of the db connection pool exhaustion. Follow-up: add alerting and capacity headroom to prevent recurrence."
+  },
+  {
+    "source_doc_id": "INC-PAY-013",
+    "title": "Payment failure on settlement-worker (upstream gateway timeout)",
+    "department": "payments",
+    "document_type": "incident_report",
+    "access_level": "confidential",
+    "access_level_num": 2,
+    "created_date": "2025-08-06",
+    "text": "Incident INC-PAY-013: Payment processing failures observed on settlement-worker. Customers experienced declined transactions and elevated latency. Impact: ~25 minutes of degraded payment throughput, affecting roughly 2764 transactions. Root cause: upstream gateway timeout. Resolution: failover to standby settlement-worker and remediation of the upstream gateway timeout. Follow-up: add alerting and capacity headroom to prevent recurrence."
+  },
+  {
+    "source_doc_id": "INC-PAY-014",
+    "title": "Payment failure on ledger-service (expired TLS certificate)",
+    "department": "payments",
+    "document_type": "incident_report",
+    "access_level": "internal",
+    "access_level_num": 1,
+    "created_date": "2026-03-12",
+    "text": "Incident INC-PAY-014: Payment processing failures observed on ledger-service. Customers experienced declined transactions and elevated latency. Impact: ~44 minutes of degraded payment throughput, affecting roughly 4474 transactions. Root cause: expired TLS certificate. Resolution: failover to standby ledger-service and remediation of the expired tls certificate. Follow-up: add alerting and capacity headroom to prevent recurrence."
+  },
+  {
+    "source_doc_id": "INC-PAY-015",
+    "title": "Payment failure on payment-gateway (DB connection pool exhaustion)",
+    "department": "payments",
+    "document_type": "incident_report",
+    "access_level": "confidential",
+    "access_level_num": 2,
+    "created_date": "2025-09-27",
+    "text": "Incident INC-PAY-015: Payment processing failures observed on payment-gateway. Customers experienced declined transactions and elevated latency. Impact: ~17 minutes of degraded payment throughput, affecting roughly 2777 transactions. Root cause: DB connection pool exhaustion. Resolution: failover to standby payment-gateway and remediation of the db connection pool exhaustion. Follow-up: add alerting and capacity headroom to prevent recurrence."
+  },
+  {
+    "source_doc_id": "INC-PAY-016",
+    "title": "Payment failure on settlement-worker (upstream gateway timeout)",
+    "department": "payments",
+    "document_type": "incident_report",
+    "access_level": "confidential",
+    "access_level_num": 2,
+    "created_date": "2026-02-09",
+    "text": "Incident INC-PAY-016: Payment processing failures observed on settlement-worker. Customers experienced declined transactions and elevated latency. Impact: ~42 minutes of degraded payment throughput, affecting roughly 3698 transactions. Root cause: upstream gateway timeout. Resolution: failover to standby settlement-worker and remediation of the upstream gateway timeout. Follow-up: add alerting and capacity headroom to prevent recurrence."
+  },
+  {
+    "source_doc_id": "INC-PAY-017",
+    "title": "Payment failure on checkout-api (expired TLS certificate)",
+    "department": "payments",
+    "document_type": "incident_report",
+    "access_level": "confidential",
+    "access_level_num": 2,
+    "created_date": "2026-03-02",
+    "text": "Incident INC-PAY-017: Payment processing failures observed on checkout-api. Customers experienced declined transactions and elevated latency. Impact: ~4 minutes of degraded payment throughput, affecting roughly 5268 transactions. Root cause: expired TLS certificate. Resolution: failover to standby checkout-api and remediation of the expired tls certificate. Follow-up: add alerting and capacity headroom to prevent recurrence."
+  },
+  {
+    "source_doc_id": "INC-PAY-018",
+    "title": "Payment failure on ledger-service (DB connection pool exhaustion)",
+    "department": "payments",
+    "document_type": "incident_report",
+    "access_level": "internal",
+    "access_level_num": 1,
+    "created_date": "2026-05-25",
+    "text": "Incident INC-PAY-018: Payment processing failures observed on ledger-service. Customers experienced declined transactions and elevated latency. Impact: ~15 minutes of degraded payment throughput, affecting roughly 5255 transactions. Root cause: DB connection pool exhaustion. Resolution: failover to standby ledger-service and remediation of the db connection pool exhaustion. Follow-up: add alerting and capacity headroom to prevent recurrence."
+  },
+  {
+    "source_doc_id": "INC-SECURITY-001",
+    "title": "Outdated dependency with known CVE",
+    "department": "security",
+    "document_type": "incident_report",
+    "access_level": "confidential",
+    "access_level_num": 2,
+    "created_date": "2025-12-07",
+    "text": "Incident INC-SECURITY-001: Outdated dependency with known CVE. Root cause: unpatched library. Resolution applied and verified. Duration ~87 minutes."
+  },
+  {
+    "source_doc_id": "INC-INFRA-002",
+    "title": "DNS resolution failures in us-east-1",
+    "department": "infra",
+    "document_type": "incident_report",
+    "access_level": "internal",
+    "access_level_num": 1,
+    "created_date": "2026-02-12",
+    "text": "Incident INC-INFRA-002: DNS resolution failures in us-east-1. Root cause: misconfigured DNS zone. Resolution applied and verified. Duration ~22 minutes."
+  },
+  {
+    "source_doc_id": "INC-SECURITY-003",
+    "title": "Suspicious login burst flagged by SIEM",
+    "department": "security",
+    "document_type": "incident_report",
+    "access_level": "confidential",
+    "access_level_num": 2,
+    "created_date": "2025-09-01",
+    "text": "Incident INC-SECURITY-003: Suspicious login burst flagged by SIEM. Root cause: credential stuffing attempt. Resolution applied and verified. Duration ~59 minutes."
+  },
+  {
+    "source_doc_id": "INC-SECURITY-004",
+    "title": "Suspicious login burst flagged by SIEM",
+    "department": "security",
+    "document_type": "incident_report",
+    "access_level": "confidential",
+    "access_level_num": 2,
+    "created_date": "2026-03-07",
+    "text": "Incident INC-SECURITY-004: Suspicious login burst flagged by SIEM. Root cause: credential stuffing attempt. Resolution applied and verified. Duration ~22 minutes."
+  },
+  {
+    "source_doc_id": "INC-INFRA-005",
+    "title": "Kubernetes node pressure caused pod evictions",
+    "department": "infra",
+    "document_type": "incident_report",
+    "access_level": "internal",
+    "access_level_num": 1,
+    "created_date": "2026-06-03",
+    "text": "Incident INC-INFRA-005: Kubernetes node pressure caused pod evictions. Root cause: node memory pressure. Resolution applied and verified. Duration ~19 minutes."
+  },
+  {
+    "source_doc_id": "INC-INFRA-006",
+    "title": "DNS resolution failures in us-east-1",
+    "department": "infra",
+    "document_type": "incident_report",
+    "access_level": "internal",
+    "access_level_num": 1,
+    "created_date": "2025-07-14",
+    "text": "Incident INC-INFRA-006: DNS resolution failures in us-east-1. Root cause: misconfigured DNS zone. Resolution applied and verified. Duration ~59 minutes."
+  },
+  {
+    "source_doc_id": "INC-SECURITY-007",
+    "title": "Outdated dependency with known CVE",
+    "department": "security",
+    "document_type": "incident_report",
+    "access_level": "confidential",
+    "access_level_num": 2,
+    "created_date": "2025-12-14",
+    "text": "Incident INC-SECURITY-007: Outdated dependency with known CVE. Root cause: unpatched library. Resolution applied and verified. Duration ~81 minutes."
+  },
+  {
+    "source_doc_id": "INC-SECURITY-008",
+    "title": "Suspicious login burst flagged by SIEM",
+    "department": "security",
+    "document_type": "incident_report",
+    "access_level": "internal",
+    "access_level_num": 1,
+    "created_date": "2025-09-17",
+    "text": "Incident INC-SECURITY-008: Suspicious login burst flagged by SIEM. Root cause: credential stuffing attempt. Resolution applied and verified. Duration ~6 minutes."
+  },
+  {
+    "source_doc_id": "INC-SECURITY-009",
+    "title": "Suspicious login burst flagged by SIEM",
+    "department": "security",
+    "document_type": "incident_report",
+    "access_level": "internal",
+    "access_level_num": 1,
+    "created_date": "2025-08-03",
+    "text": "Incident INC-SECURITY-009: Suspicious login burst flagged by SIEM. Root cause: credential stuffing attempt. Resolution applied and verified. Duration ~48 minutes."
+  },
+  {
+    "source_doc_id": "INC-SECURITY-010",
+    "title": "Suspicious login burst flagged by SIEM",
+    "department": "security",
+    "document_type": "incident_report",
+    "access_level": "confidential",
+    "access_level_num": 2,
+    "created_date": "2025-11-17",
+    "text": "Incident INC-SECURITY-010: Suspicious login burst flagged by SIEM. Root cause: credential stuffing attempt. Resolution applied and verified. Duration ~25 minutes."
+  },
+  {
+    "source_doc_id": "INC-INFRA-011",
+    "title": "Kubernetes node pressure caused pod evictions",
+    "department": "infra",
+    "document_type": "incident_report",
+    "access_level": "internal",
+    "access_level_num": 1,
+    "created_date": "2026-02-13",
+    "text": "Incident INC-INFRA-011: Kubernetes node pressure caused pod evictions. Root cause: node memory pressure. Resolution applied and verified. Duration ~69 minutes."
+  },
+  {
+    "source_doc_id": "INC-INFRA-012",
+    "title": "Kubernetes node pressure caused pod evictions",
+    "department": "infra",
+    "document_type": "incident_report",
+    "access_level": "internal",
+    "access_level_num": 1,
+    "created_date": "2025-08-11",
+    "text": "Incident INC-INFRA-012: Kubernetes node pressure caused pod evictions. Root cause: node memory pressure. Resolution applied and verified. Duration ~43 minutes."
+  },
+  {
+    "source_doc_id": "RB-001",
+    "title": "Payment gateway failover runbook",
+    "department": "payments",
+    "document_type": "runbook",
+    "access_level": "internal",
+    "access_level_num": 1,
+    "created_date": "2026-04-10",
+    "text": "Steps to fail over from primary to standby payment-gateway, validate health checks, drain connections, and restore traffic. Includes TLS cert rotation."
+  },
+  {
+    "source_doc_id": "RB-002",
+    "title": "Database connection pool tuning runbook",
+    "department": "infra",
+    "document_type": "runbook",
+    "access_level": "internal",
+    "access_level_num": 1,
+    "created_date": "2025-12-18",
+    "text": "How to detect and remediate DB connection pool exhaustion: inspect pool metrics, raise max connections, recycle leaked connections, and add backpressure."
+  },
+  {
+    "source_doc_id": "RB-003",
+    "title": "Kubernetes node recovery runbook",
+    "department": "infra",
+    "document_type": "runbook",
+    "access_level": "internal",
+    "access_level_num": 1,
+    "created_date": "2026-04-06",
+    "text": "Procedure to cordon, drain, and replace an unhealthy node and reschedule pods."
+  },
+  {
+    "source_doc_id": "RB-004",
+    "title": "Incident response runbook",
+    "department": "security",
+    "document_type": "runbook",
+    "access_level": "internal",
+    "access_level_num": 1,
+    "created_date": "2025-09-24",
+    "text": "Triage, contain, eradicate, and recover from a security incident; evidence capture."
+  },
+  {
+    "source_doc_id": "ARCH-001",
+    "title": "Payments platform architecture",
+    "department": "payments",
+    "document_type": "architecture_doc",
+    "access_level": "internal",
+    "access_level_num": 1,
+    "created_date": "2025-09-29",
+    "text": "checkout-api fronts payment-gateway, which calls ledger-service and settlement-worker. Data flows through an event bus; idempotency keys dedupe retries."
+  },
+  {
+    "source_doc_id": "ARCH-002",
+    "title": "Service mesh and networking design",
+    "department": "infra",
+    "document_type": "architecture_doc",
+    "access_level": "internal",
+    "access_level_num": 1,
+    "created_date": "2026-06-27",
+    "text": "East-west traffic via service mesh with mTLS; north-south via API gateway. Multi-AZ deployment with autoscaling."
+  },
+  {
+    "source_doc_id": "ARCH-003",
+    "title": "Identity and access architecture",
+    "department": "security",
+    "document_type": "architecture_doc",
+    "access_level": "internal",
+    "access_level_num": 1,
+    "created_date": "2025-08-25",
+    "text": "OIDC-based SSO, short-lived tokens, RBAC at service boundaries, audit logging."
+  },
+  {
+    "source_doc_id": "SPEC-001",
+    "title": "Instant payouts product spec",
+    "department": "payments",
+    "document_type": "product_spec",
+    "access_level": "public",
+    "access_level_num": 0,
+    "created_date": "2026-01-13",
+    "text": "Feature for sub-minute payouts. SLA: 99.95% availability, p99 < 2s. Supports refunds and reversals."
+  },
+  {
+    "source_doc_id": "SPEC-002",
+    "title": "Subscription billing spec",
+    "department": "payments",
+    "document_type": "product_spec",
+    "access_level": "public",
+    "access_level_num": 0,
+    "created_date": "2025-10-20",
+    "text": "Recurring billing with retries on soft declines and dunning workflows."
+  },
+  {
+    "source_doc_id": "SPEC-003",
+    "title": "Observability platform spec",
+    "department": "infra",
+    "document_type": "product_spec",
+    "access_level": "public",
+    "access_level_num": 0,
+    "created_date": "2026-06-18",
+    "text": "Tracing, metrics, and structured logs with per-tenant dashboards."
+  },
+  {
+    "source_doc_id": "POL-001",
+    "title": "Data classification policy",
+    "department": "security",
+    "document_type": "policy",
+    "access_level": "internal",
+    "access_level_num": 1,
+    "created_date": "2026-05-01",
+    "text": "Defines public/internal/confidential/restricted tiers and handling rules."
+  },
+  {
+    "source_doc_id": "POL-002",
+    "title": "Access control policy",
+    "department": "security",
+    "document_type": "policy",
+    "access_level": "internal",
+    "access_level_num": 1,
+    "created_date": "2025-12-24",
+    "text": "Least-privilege, role-based access, periodic access reviews."
+  }
+]

@@ -1,118 +1,149 @@
 # Graph Report - .  (2026-06-28)
 
 ## Corpus Check
-- Corpus is ~18,718 words - fits in a single context window. You may not need a graph.
+- Corpus is ~41,732 words - fits in a single context window. You may not need a graph.
 
 ## Summary
-- 106 nodes · 112 edges · 14 communities (10 shown, 4 thin omitted)
-- Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 4 edges (avg confidence: 0.75)
-- Token cost: ~25,000 input · ~8,000 output
+- 297 nodes · 590 edges · 27 communities (26 shown, 1 thin omitted)
+- Extraction: 77% EXTRACTED · 23% INFERRED · 0% AMBIGUOUS · INFERRED: 137 edges (avg confidence: 0.78)
+- Token cost: 21,290 input · 16,043 output
 
 ## Community Hubs (Navigation)
-- [[_COMMUNITY_Research Tools & RLM|Research Tools & RLM]]
-- [[_COMMUNITY_graphify Pipeline|graphify Pipeline]]
-- [[_COMMUNITY_Retrieval & Infrastructure|Retrieval & Infrastructure]]
-- [[_COMMUNITY_LangGraph Orchestration|LangGraph Orchestration]]
-- [[_COMMUNITY_FastAPI Async Backend|FastAPI Async Backend]]
-- [[_COMMUNITY_Security & RBAC|Security & RBAC]]
-- [[_COMMUNITY_Ponytail Core Methodology|Ponytail Core Methodology]]
-- [[_COMMUNITY_Streamlit UI|Streamlit UI]]
-- [[_COMMUNITY_LLM Models|LLM Models]]
-- [[_COMMUNITY_Memory & Postgres|Memory & Postgres]]
-- [[_COMMUNITY_Ponytail Debt Ledger|Ponytail Debt Ledger]]
-- [[_COMMUNITY_Ponytail Gain Scoreboard|Ponytail Gain Scoreboard]]
-- [[_COMMUNITY_Ponytail Help|Ponytail Help]]
-- [[_COMMUNITY_Synthetic Data Research|Synthetic Data Research]]
+- [[_COMMUNITY_Architecture & Requirements|Architecture & Requirements]]
+- [[_COMMUNITY_LLM Agents & RLM|LLM Agents & RLM]]
+- [[_COMMUNITY_LangGraph & UI Flow|LangGraph & UI Flow]]
+- [[_COMMUNITY_API & Persistence|API & Persistence]]
+- [[_COMMUNITY_Authentication|Authentication]]
+- [[_COMMUNITY_Core Config & LLM|Core Config & LLM]]
+- [[_COMMUNITY_Pinecone Retrieval|Pinecone Retrieval]]
+- [[_COMMUNITY_Rate Limiting|Rate Limiting]]
+- [[_COMMUNITY_Guardrails|Guardrails]]
+- [[_COMMUNITY_API Schemas|API Schemas]]
+- [[_COMMUNITY_RBAC|RBAC]]
+- [[_COMMUNITY_Synthetic Data|Synthetic Data]]
+- [[_COMMUNITY_Graph Builder|Graph Builder]]
+- [[_COMMUNITY_Python Analysis Tool|Python Analysis Tool]]
+- [[_COMMUNITY_MCP Server|MCP Server]]
+- [[_COMMUNITY_Graph State|Graph State]]
 
 ## God Nodes (most connected - your core abstractions)
-1. `org-agent` - 12 edges
-2. `LangGraph Supervisor StateGraph` - 9 edges
-3. `Research Agent` - 9 edges
-4. `graphify Skill` - 7 edges
-5. `FastAPI async backend` - 7 edges
-6. `Guardrails` - 7 edges
-7. `RBAC` - 6 edges
-8. `LLM access via LiteLLM/OpenRouter/Gemini` - 6 edges
-9. `Streamlit UI` - 5 edges
-10. `Pinecone hybrid retrieval` - 5 edges
+1. `get_settings()` - 18 edges
+2. `FastAPI` - 12 edges
+3. `LangGraph supervisor multi-agent` - 11 edges
+4. `response_agent()` - 10 edges
+5. `RBAC` - 10 edges
+6. `PineconeRetriever` - 9 edges
+7. `research_agent()` - 9 edges
+8. `org-agent` - 9 edges
+9. `Research Agent` - 9 edges
+10. `Recursive Language Model` - 9 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Community detection` --semantically_similar_to--> `Research Agent`  [INFERRED] [semantically similar]
-  .devin/skills/graphify/SKILL.md → docs/architecture.md
-- `graphify query command` --semantically_similar_to--> `Knowledge Search Tool`  [INFERRED] [semantically similar]
-  .devin/skills/graphify/SKILL.md → docs/architecture.md
-- `graphify explain command` --semantically_similar_to--> `Response Agent`  [INFERRED] [semantically similar]
-  .devin/skills/graphify/SKILL.md → docs/architecture.md
-- `Over-engineering review` --semantically_similar_to--> `Repo-wide audit`  [INFERRED] [semantically similar]
-  .devin/skills/ponytail-review/SKILL.md → .devin/skills/ponytail-audit/SKILL.md
-- `AI Lead Technical Assessment objective` --conceptually_related_to--> `org-agent`  [EXTRACTED]
-  docs/requirement.txt → docs/architecture.md
+- `test_viewer_research_is_downgraded_not_analytics()` --calls--> `route_from_supervisor()`  [INFERRED]
+  tests/test_graph_offline.py → app/graph/nodes.py
+- `test_rlm_offline_extraction_from_root_cause_pattern()` --calls--> `_extract_batch()`  [INFERRED]
+  tests/test_graph_offline.py → app/graph/nodes.py
+- `main()` --calls--> `configure_logging()`  [INFERRED]
+  scripts/ingest.py → app/logging.py
+- `main()` --calls--> `get_logger()`  [INFERRED]
+  scripts/ingest.py → app/logging.py
+- `test_role_permissions()` --calls--> `permissions_for()`  [INFERRED]
+  tests/test_rbac.py → app/rbac.py
 
 ## Import Cycles
 - None detected.
 
 ## Hyperedges (group relationships)
-- **graphify pipeline components** — graphify_detection, graphify_ast_extraction, graphify_semantic_extraction, graphify_subagent_system, graphify_cache [EXTRACTED 1.00]
-- **graphify output formats** — graphify_html_output, graphify_json_output, graphify_graph_report [EXTRACTED 1.00]
-- **Ponytail ladder principles** — ponytail_yagni, ponytail_stdlib, ponytail_native [EXTRACTED 1.00]
-- **org-agent multi-agent team** — architecture_supervisor_agent, architecture_retrieval_agent, architecture_research_agent, architecture_response_agent [EXTRACTED 1.00]
-- **org-agent LLM stack** — architecture_llm_access, architecture_gemini_3_flash, architecture_gemini_2_5_flash, architecture_gemini_3_pro [EXTRACTED 1.00]
+- **RAG request pipeline** — fastapi, input_guardrail, supervisor_agent, retrieval_agent, knowledge_search_tool, retrieved_content_guardrail, response_agent, citation_groundedness_check, streamlit_ui [INFERRED]
+- **RLM research pipeline** — supervisor_agent, research_agent, metadata_only_planning, map_reduce_subagents, python_analysis_tool, response_agent, agent_activity_panel [INFERRED]
+- **Defense-in-depth security stack** — rbac, input_guardrail, retrieved_content_guardrail, citation_groundedness_check, brand_safety_guardrail, human_in_the_loop [INFERRED]
+- **Memory architecture** — postgres, async_postgres_saver, thread_memory, long_term_memory_store, feedback_loop [INFERRED]
+- **LLM routing chain** — litellm, openrouter, gemini_3_flash, gemini_2_5_flash, gemini_3_pro [INFERRED]
+- **Hybrid retrieval stack** — pinecone, llama_text_embed_v2, pinecone_sparse_english_v0, bge_reranker_v2_m3, namespaces_access_level, metadata_rbac_filter [INFERRED]
+- **LangGraph agent team** — langgraph_supervisor_multi_agent, supervisor_agent, retrieval_agent, research_agent, response_agent, hitl_approval_node [INFERRED]
+- **Requirements coverage** — requirement_doc, streamlit_chat_streaming_req, langgraph_multi_agent_req, rlm_req, hybrid_retrieval_pinecone_req, authn_rbac_req, langsmith_observability_req [INFERRED]
 
-## Communities (14 total, 4 thin omitted)
+## Communities (27 total, 1 thin omitted)
 
-### Community 0 - "Research Tools & RLM"
+### Community 0 - "Architecture & Requirements"
+Cohesion: 0.06
+Nodes (60): ADR-004: Pinecone hybrid retrieval with hosted rerank, ADR-005: Postgres persistence, ADR-006: RBAC enforced at tool boundary, ADR-007: Keycloak-ready auth interface, ADR-009: Per-user token-bucket rate limiting, ADR-010: Python Analysis in resource-limited subprocess, ADR-011: Streaming via FastAPI SSE, ADR-012: uv + Python 3.11+; minimal Streamlit (+52 more)
+
+### Community 1 - "LLM Agents & RLM"
+Cohesion: 0.15
+Nodes (26): ADR-001: LLM via LiteLLM → OpenRouter → Gemini, ADR-002: LangGraph supervisor multi-agent, ADR-003: RLM as depth-1 context-as-data, ADR-008: Lightweight guardrails + LLM-as-judge, Brand-safety guardrail, Citation/groundedness check, Context-as-data, Depth-1 RLM (+18 more)
+
+### Community 2 - "LangGraph & UI Flow"
+Cohesion: 0.20
+Nodes (19): activity(), emit(), token(), format_context(), knowledge_search(), _heuristic_intent(), hitl_approval(), _last_user_text() (+11 more)
+
+### Community 3 - "API & Persistence"
 Cohesion: 0.16
-Nodes (14): Knowledge Search Tool, MCP server, Python Analysis Tool, Research Agent, ADR-003 RLM depth-1 implementation, Knowledge Search Tool, MCP tools, Python Analysis Tool (+6 more)
+Nodes (16): get_graph(), _main(), configure_logging(), get_logger(), close_pool(), get_checkpointer(), get_pool(), get_store() (+8 more)
 
-### Community 1 - "graphify Pipeline"
+### Community 4 - "Authentication"
 Cohesion: 0.16
-Nodes (14): AST structural extraction, Extraction cache, Community detection, File detection, GRAPH_REPORT.md, Honest audit trail, Interactive HTML visualization, GraphRAG-ready JSON (+6 more)
+Nodes (15): ABC, AuthProvider, AuthError, AuthProvider, make(), User, get_current_user(), Exception (+7 more)
 
-### Community 2 - "Retrieval & Infrastructure"
+### Community 5 - "Core Config & LLM"
 Cohesion: 0.17
-Nodes (12): Docker Compose, LangSmith observability, Pinecone hybrid retrieval, ADR-004 Pinecone hybrid retrieval with hosted rerank, Enterprise AI Assistant, org-agent, Hybrid retrieval requirement, LangSmith observability requirement (+4 more)
+Nodes (12): BaseSettings, get_settings(), Settings, acompletion(), astream(), _common_kwargs(), configure_observability(), _fallbacks() (+4 more)
 
-### Community 3 - "LangGraph Orchestration"
-Cohesion: 0.22
-Nodes (11): HITL approval node, LangGraph Supervisor StateGraph, Response Agent, Retrieval Agent, Supervisor Agent, ADR-002 LangGraph supervisor multi-agent, Retrieval Agent (RAG), Response Agent (+3 more)
+### Community 6 - "Pinecone Retrieval"
+Cohesion: 0.16
+Nodes (9): main(), to_records(), _dedupe(), dense(), get_retriever(), namespaces_for(), PineconeRetriever, _search_index() (+1 more)
 
-### Community 4 - "FastAPI Async Backend"
-Cohesion: 0.20
-Nodes (10): FastAPI async backend, Rate limiting, SSE streaming, ADR-009 Token-bucket rate limiting, Error handling requirement, FastAPI backend requirement, Rate limiting requirement, Async engineering & streaming (+2 more)
+### Community 7 - "Rate Limiting"
+Cohesion: 0.23
+Nodes (9): get_rate_limiter(), InMemoryTokenBucket, RateLimitResult, RedisTokenBucket, TokenBucket, enforce_rate_limit(), test_burst_then_deny_then_refill(), test_per_user_isolation() (+1 more)
 
-### Community 5 - "Security & RBAC"
-Cohesion: 0.20
-Nodes (10): Guardrails, RBAC, ADR-006 RBAC at tool boundary, ADR-008 Lightweight guardrails, Authentication & roles, Security & guardrails, AuthN/AuthZ RBAC requirement, Security requirements (+2 more)
+### Community 8 - "Guardrails"
+Cohesion: 0.24
+Nodes (12): check_citations(), extract_citations(), GuardResult, inspect_input(), inspect_retrieved(), chat(), test_citation_check_detects_hallucination(), test_clean_input_passes() (+4 more)
 
-### Community 6 - "Ponytail Core Methodology"
-Cohesion: 0.20
-Nodes (10): Repo-wide audit, Ponytail Audit Skill, Ponytail ladder, Lazy mode, Native platform first, Over-engineering review, Ponytail Review Skill, Ponytail Skill (+2 more)
+### Community 9 - "API Schemas"
+Cohesion: 0.24
+Nodes (10): BaseModel, feedback(), health(), login(), threads(), ChatRequest, FeedbackRequest, LoginResponse (+2 more)
 
-### Community 7 - "Streamlit UI"
-Cohesion: 0.29
-Nodes (7): Agent Activity Panel, Streamlit UI, ADR-012 uv + Python 3.11 + minimal Streamlit, Agent Activity Panel, Chat window, Agent Activity Panel requirement, Streamlit UI requirement
+### Community 10 - "RBAC"
+Cohesion: 0.35
+Nodes (9): allowed_tools(), can_use_tool(), has_permission(), permissions_for(), test_allowed_tools_grows_with_role(), test_has_permission(), test_role_permissions(), test_unknown_tool_is_denied_fail_closed() (+1 more)
 
-### Community 8 - "LLM Models"
-Cohesion: 0.29
-Nodes (7): Gemini 2.5 Flash, Gemini 3 Flash, Gemini 3 Pro, LLM access via LiteLLM/OpenRouter/Gemini, ADR-001 LLM via LiteLLM/OpenRouter/Gemini, LLM requirement, LLM selection research
+### Community 11 - "Synthetic Data"
+Cohesion: 0.53
+Nodes (10): _architecture(), _date(), _doc(), generate(), main(), _other_incidents(), _payment_incidents(), _policies() (+2 more)
 
-### Community 9 - "Memory & Postgres"
-Cohesion: 0.40
-Nodes (5): Postgres checkpointing, ADR-005 Postgres persistence, Memory, Memory requirement, Memory research
+### Community 12 - "Graph Builder"
+Cohesion: 0.33
+Nodes (7): build_graph(), _make_builder(), _payload(), test_qa_path_produces_answer_offline(), test_research_path_runs_offline(), test_rlm_offline_extraction_from_root_cause_pattern(), test_viewer_research_is_downgraded_not_analytics()
+
+### Community 13 - "Python Analysis Tool"
+Cohesion: 0.43
+Nodes (5): run_analysis(), test_basic_computation(), test_blocked_import_fails(), test_counter_reduce(), test_timeout()
+
+### Community 14 - "MCP Server"
+Cohesion: 0.70
+Nodes (4): employee_directory(), incident_records(), _match(), service_catalog()
 
 ## Knowledge Gaps
-- **68 isolated node(s):** `graphify path command`, `Interactive HTML visualization`, `GraphRAG-ready JSON`, `GRAPH_REPORT.md`, `Extraction cache` (+63 more)
+- **7 isolated node(s):** `Feedback loop`, `Human-in-the-loop`, `Python-expressible search plan`, `Metadata RBAC filter`, `Department metadata filter` (+2 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **4 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **1 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `org-agent` connect `Retrieval & Infrastructure` to `LangGraph Orchestration`, `FastAPI Async Backend`, `Security & RBAC`, `Streamlit UI`, `Memory & Postgres`?**
-  _High betweenness centrality (0.438) - this node is a cross-community bridge._
-- **Why does `LangGraph Supervisor StateGraph` connect `LangGraph Orchestration` to `Research Tools & RLM`, `Retrieval & Infrastructure`?**
-  _High betweenness centrality (0.338) - this node is a cross-community bridge._
-- **Why does `Research Agent` connect `Research Tools & RLM` to `graphify Pipeline`, `LangGraph Orchestration`?**
-  _High betweenness centrality (0.197) - this node is a cross-community bridge._
-- **What connects `graphify path command`, `Interactive HTML visualization`, `GraphRAG-ready JSON` to the rest of the system?**
-  _68 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Why does `FastAPI` connect `Architecture & Requirements` to `LLM Agents & RLM`, `API & Persistence`, `Core Config & LLM`, `Rate Limiting`, `API Schemas`?**
+  _High betweenness centrality (0.348) - this node is a cross-community bridge._
+- **Why does `_run_stream()` connect `API & Persistence` to `LangGraph & UI Flow`, `Core Config & LLM`?**
+  _High betweenness centrality (0.107) - this node is a cross-community bridge._
+- **Why does `get_settings()` connect `Core Config & LLM` to `LangGraph & UI Flow`, `API & Persistence`, `Pinecone Retrieval`, `Rate Limiting`, `API Schemas`?**
+  _High betweenness centrality (0.106) - this node is a cross-community bridge._
+- **Are the 16 inferred relationships involving `get_settings()` (e.g. with `get_rate_limiter()` and `acompletion()`) actually correct?**
+  _`get_settings()` has 16 INFERRED edges - model-reasoned connections that need verification._
+- **Are the 7 inferred relationships involving `response_agent()` (e.g. with `get_settings()` and `activity()`) actually correct?**
+  _`response_agent()` has 7 INFERRED edges - model-reasoned connections that need verification._
+- **What connects `Feedback loop`, `Human-in-the-loop`, `Python-expressible search plan` to the rest of the system?**
+  _7 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Should `Architecture & Requirements` be split into smaller, more focused modules?**
+  _Cohesion score 0.05961538461538462 - nodes in this community are weakly interconnected._
