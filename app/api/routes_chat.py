@@ -63,7 +63,11 @@ async def _run_stream(user: User, message: str, thread_id: str, resume=None) -> 
 
     yield _sse({"type": "done", "thread_id": thread_id, "answer": final_answer})
     try:
-        await upsert_thread(thread_id, user.identity, title=message[:80])
+        await upsert_thread(
+            thread_id, user.identity,
+            title=message[:80] or final_answer[:60] or thread_id[:36],
+            summary=final_answer[:150] if final_answer else "",
+        )
     except Exception as exc:  # noqa: BLE001 - persistence is best-effort for previews
         log.warning("thread_persist_failed", error=str(exc))
 

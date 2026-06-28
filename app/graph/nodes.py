@@ -29,9 +29,21 @@ _ROOT_CAUSE_RE = re.compile(r"root cause:\s*([^.]+)", re.IGNORECASE)
 
 # MCP tool → keywords that trigger it
 _MCP_TOOL_KEYWORDS: dict[str, list[str]] = {
-    "employee_directory": ["employee", "who ", "staff", "team", "manager", "engineer", "person"],
-    "service_catalog": ["service", "sla", "catalog", "gateway", "tier", "api ", "uptime"],
-    "incident_records": ["incident", "outage", "failure", "resolved", "sev", "inc-"],
+    "employee_directory": [
+        "employee", "staff", "team member", "person", "manager", "engineer",
+        "who is", "who are", "directory", "find details", "details of",
+        "tell me about", "profile", "contact", "email", "phone", "slack",
+        "location of", "skills of", "find employee", "find person",
+    ],
+    "service_catalog": [
+        "service", "sla", "catalog", "gateway", "tier", "api ", "uptime",
+        "endpoint", "on.call", "on call", "runbook", "dependency", "dependencies",
+        "service details", "which service", "checkout", "ledger", "fraud",
+    ],
+    "incident_records": [
+        "incident", "outage", "failure", "resolved", "sev", "inc-",
+        "root cause", "incident record", "find incident", "what happened",
+    ],
 }
 
 
@@ -67,11 +79,11 @@ async def _call_mcp_tools(query: str, permissions: list) -> list[dict]:
                 activity("tool", "done", tool=tool_name, results=len(records))
                 for i, r in enumerate(records):
                     short = tool_name.replace("_", "-")
-                    val0 = str(list(r.values())[0]) if isinstance(r, dict) else str(r)[:60]
+                    label = r.get("name") or r.get("title") or r.get("id") or str(i) if isinstance(r, dict) else str(r)[:60]
                     chunks.append({
                         "chunk_id": f"{short}-{i}",
                         "text": json.dumps(r, ensure_ascii=False) if isinstance(r, dict) else str(r),
-                        "title": f"Enterprise Data ({tool_name}): {val0}",
+                        "title": f"Enterprise Data ({tool_name}): {label}",
                         "score": 0.8,
                         "source_doc_id": f"mcp-{short}",
                     })
@@ -107,7 +119,7 @@ def _mcp_direct_fallback(tool_name: str, query: str) -> list[dict]:
             {
                 "chunk_id": f"{short}-{i}",
                 "text": json.dumps(r, ensure_ascii=False),
-                "title": f"Enterprise Data ({tool_name}): {str(list(r.values())[0]) if r else ''}",
+                "title": f"Enterprise Data ({tool_name}): {r.get('name') or r.get('title') or r.get('id') or str(i)}",
                 "score": 0.8,
                 "source_doc_id": f"mcp-{short}",
             }
@@ -158,8 +170,19 @@ def _last_user_text(state: AgentState) -> str:
     return ""
 
 
+_QA_OVERRIDE_KEYWORDS = (
+    "employee", "staff", "directory", "person", "who is", "find details",
+    "tell me about", "details of", "profile of", "contact", "email of",
+    "service catalog", "service details", "which service", "sla of",
+    "incident record", "find incident",
+)
+
+
 def _heuristic_intent(text: str) -> str:
     t = text.lower()
+    # Employee/service/directory lookups → always qa (handled by retrieval_agent + MCP)
+    if any(k in t for k in _QA_OVERRIDE_KEYWORDS):
+        return "qa"
     if any(k in t for k in ("summarize all", "recurring", "root cause", "across all", "investigate", "all outage", "all incidents")):
         return "research"
     if any(k in t for k in ("delete", "deactivate", "grant access", "admin action", "reset password")):
@@ -189,10 +212,14 @@ async def supervisor(state: AgentState) -> dict:
                     {
                         "role": "system",
                         "content": (
-                            "Classify the user's request into exactly one label: "
-                            "qa (single factual question), research (summarize/aggregate across "
-                            "many documents), admin (administrative/sensitive action), smalltalk. "
-                            "Reply with only the label."
+                            "Classify the user's request into exactly one label:\n"
+                            "  qa       – single factual lookup (who is X, details of Y, find Z, "
+                            "employee/service/incident query, specific document question)\n"
+                            "  research – cross-document summarization, aggregate analysis, "
+                            "find recurring patterns, compare many items\n"
+                            "  admin    – destructive or sensitive action (delete, reset, grant access)\n"
+                            "  smalltalk – greeting, thanks, chitchat\n"
+                            "Reply with only the label, nothing else."
                         ),
                     },
                     {"role": "user", "content": text},
@@ -203,6 +230,9 @@ async def supervisor(state: AgentState) -> dict:
             label = resp.choices[0].message.content.strip().lower()
             if label in INTENTS:
                 intent = label
+            # Re-apply MCP-keyword override: employee/service lookups must go to retrieval_agent
+            if intent != "qa" and any(k in text.lower() for k in _QA_OVERRIDE_KEYWORDS):
+                intent = "qa"
         except Exception as exc:  # noqa: BLE001 - keep heuristic
             log.warning("supervisor_llm_failed", error=str(exc))
     ev = activity("supervisor", "routed", intent=intent, turn=turn)

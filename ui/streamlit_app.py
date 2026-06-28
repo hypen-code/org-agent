@@ -135,10 +135,36 @@ with st.sidebar:
         st.caption(f"Role: {u['role']}")
         st.caption(f"Permissions: {', '.join(u['permissions'])}")
         st.caption(f"Departments: {', '.join(u['departments'])}")
-    if st.button("New conversation"):
-        st.session_state.thread_id = str(uuid.uuid4())
-        st.session_state.history = []
-        st.session_state.pending_approval = False
+        st.caption(f"Thread: `{st.session_state.thread_id[:8]}…`")
+        if st.button("New conversation"):
+            st.session_state.thread_id = str(uuid.uuid4())
+            st.session_state.history = []
+            st.session_state.pending_approval = False
+
+        st.divider()
+        st.subheader("Thread History")
+        try:
+            _tr = httpx.get(f"{API}/threads", headers=_headers(), timeout=5)
+            if _tr.status_code == 200:
+                _threads = _tr.json()
+                if not _threads:
+                    st.caption("No previous threads.")
+                for _t in _threads[:10]:
+                    _label = (_t.get("title") or _t["thread_id"])[:40]
+                    _summary = (_t.get("summary") or "")[:80]
+                    _tid = _t["thread_id"]
+                    _active = "▶ " if _tid == st.session_state.thread_id else ""
+                    if st.button(f"{_active}{_label}", key=f"th_{_tid}", use_container_width=True):
+                        st.session_state.thread_id = _tid
+                        st.session_state.history = []
+                        st.session_state.pending_approval = False
+                        st.rerun()
+                    if _summary:
+                        st.caption(_summary)
+            else:
+                st.caption("History unavailable.")
+        except Exception:
+            st.caption("History unavailable.")
 
 if not st.session_state.get("user"):
     st.info("Sign in from the sidebar to start. Demo tokens: viewer, analyst, admin.")
