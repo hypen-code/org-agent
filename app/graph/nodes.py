@@ -18,7 +18,7 @@ from app.graph.state import AgentState
 from app.guardrails import check_citations
 from app.llm import acompletion, astream
 from app.logging import get_logger
-from app.rbac import PERM_ADMIN, PERM_ANALYTICS, has_permission
+from app.rbac import PERM_ADMIN, PERM_ANALYTICS, PERM_MCP, has_permission
 from app.tools.knowledge_search import format_context, knowledge_search
 from app.tools.python_analysis import run_analysis
 
@@ -26,6 +26,127 @@ log = get_logger("graph")
 
 INTENTS = {"qa", "research", "admin", "smalltalk"}
 _ROOT_CAUSE_RE = re.compile(r"root cause:\s*([^.]+)", re.IGNORECASE)
+
+# MCP tool → keywords that trigger it
+_MCP_TOOL_KEYWORDS: dict[str, list[str]] = {
+    "employee_directory": ["employee", "who ", "staff", "team", "manager", "engineer", "person"],
+    "service_catalog": ["service", "sla", "catalog", "gateway", "tier", "api ", "uptime"],
+    "incident_records": ["incident", "outage", "failure", "resolved", "sev", "inc-"],
+}
+
+
+async def _call_mcp_tools(query: str, permissions: list) -> list[dict]:
+    """Call relevant MCP tools for Analyst+ users; degrade gracefully on failure."""
+    if not has_permission(permissions, PERM_MCP):
+        return []
+    q_lower = query.lower()
+    tools_to_call = [
+        name for name, kws in _MCP_TOOL_KEYWORDS.items() if any(k in q_lower for k in kws)
+    ]
+    if not tools_to_call:
+        return []
+    chunks: list[dict] = []
+    try:
+        from langchain_mcp_adapters.client import MultiServerMCPClient
+
+        from app.config import get_settings as _gs
+
+        client = MultiServerMCPClient(
+            {"enterprise": {"url": _gs().mcp_url, "transport": "streamable_http"}}
+        )
+        tools = await client.get_tools()
+        tool_map = {t.name: t for t in tools}
+        for tool_name in tools_to_call:
+            if tool_name not in tool_map:
+                chunks.extend(_mcp_direct_fallback(tool_name, query))
+                continue
+            activity("tool", "calling", tool=tool_name, query=query[:80])
+            try:
+                result = await tool_map[tool_name].ainvoke({"query": query})
+                records = result if isinstance(result, list) else [result]
+                activity("tool", "done", tool=tool_name, results=len(records))
+                for i, r in enumerate(records):
+                    short = tool_name.replace("_", "-")
+                    val0 = str(list(r.values())[0]) if isinstance(r, dict) else str(r)[:60]
+                    chunks.append({
+                        "chunk_id": f"{short}-{i}",
+                        "text": json.dumps(r, ensure_ascii=False) if isinstance(r, dict) else str(r),
+                        "title": f"Enterprise Data ({tool_name}): {val0}",
+                        "score": 0.8,
+                        "source_doc_id": f"mcp-{short}",
+                    })
+            except Exception as exc:  # noqa: BLE001
+                log.warning("mcp_tool_invoke_failed", tool=tool_name, error=str(exc))
+                activity("tool", "failed", tool=tool_name)
+                chunks.extend(_mcp_direct_fallback(tool_name, query))
+    except Exception as exc:  # noqa: BLE001
+        log.warning("mcp_client_failed", error=str(exc))
+        for tool_name in tools_to_call:
+            chunks.extend(_mcp_direct_fallback(tool_name, query))
+    return chunks
+
+
+def _mcp_direct_fallback(tool_name: str, query: str) -> list[dict]:
+    """Fallback: call MCP server functions directly when MCP protocol fails."""
+    try:
+        from app.mcp_server.server import employee_directory, incident_records, service_catalog
+
+        fn_map = {
+            "employee_directory": employee_directory,
+            "service_catalog": service_catalog,
+            "incident_records": incident_records,
+        }
+        fn = fn_map.get(tool_name)
+        if not fn:
+            return []
+        activity("tool", "calling", tool=tool_name, query=query[:80], via="direct")
+        records = fn(query)
+        activity("tool", "done", tool=tool_name, results=len(records))
+        short = tool_name.replace("_", "-")
+        return [
+            {
+                "chunk_id": f"{short}-{i}",
+                "text": json.dumps(r, ensure_ascii=False),
+                "title": f"Enterprise Data ({tool_name}): {str(list(r.values())[0]) if r else ''}",
+                "score": 0.8,
+                "source_doc_id": f"mcp-{short}",
+            }
+            for i, r in enumerate(records)
+        ]
+    except Exception as exc:  # noqa: BLE001
+        log.warning("mcp_direct_fallback_failed", tool=tool_name, error=str(exc))
+        return []
+
+
+async def _read_user_topics(user_id: str) -> list[str]:
+    """Read recent query topics from long-term Postgres store."""
+    if not user_id:
+        return []
+    try:
+        from app.memory.persistence import get_store
+
+        store = await get_store().get()
+        item = await store.aget(("user_topics", user_id), "recent")
+        return item.value.get("topics", []) if item else []
+    except Exception:  # noqa: BLE001
+        return []
+
+
+async def _write_user_topic(user_id: str, topic: str) -> None:
+    """Persist current query topic to long-term Postgres store."""
+    if not user_id or not topic:
+        return
+    try:
+        from app.memory.persistence import get_store
+
+        store = await get_store().get()
+        item = await store.aget(("user_topics", user_id), "recent")
+        topics: list[str] = item.value.get("topics", []) if item else []
+        if topic not in topics:
+            topics = [topic] + topics[:9]
+        await store.aput(("user_topics", user_id), "recent", {"topics": topics})
+    except Exception:  # noqa: BLE001
+        pass
 
 
 def _last_user_text(state: AgentState) -> str:
@@ -52,6 +173,13 @@ def _heuristic_intent(text: str) -> str:
 async def supervisor(state: AgentState) -> dict:
     text = _last_user_text(state)
     turn = state.get("turn", 0) + 1
+    user_id = state.get("user_id", "")
+
+    # Long-term memory: surface recent topics for context
+    recent_topics = await _read_user_topics(user_id)
+    if recent_topics:
+        activity("memory", "loaded", user=user_id, recent_topics=recent_topics[:3])
+
     intent = _heuristic_intent(text)
     s = get_settings()
     if s.llm_configured:
@@ -102,7 +230,11 @@ def route_from_supervisor(state: AgentState) -> str:
 # ----------------------------- retrieval agent -----------------------------
 async def retrieval_agent(state: AgentState) -> dict:
     query = _last_user_text(state)
+    permissions = state.get("permissions", [])
     activity("retrieval_agent", "searching", query=query)
+
+    # Tool: knowledge_search
+    activity("tool", "calling", tool="knowledge_search", query=query[:80])
     try:
         chunks = await knowledge_search(
             query=query,
@@ -112,13 +244,20 @@ async def retrieval_agent(state: AgentState) -> dict:
     except Exception as exc:  # noqa: BLE001 - degrade to empty context
         log.warning("retrieval_failed", error=str(exc))
         chunks = []
+    activity("tool", "done", tool="knowledge_search", candidates=len(chunks))
+
+    # MCP tools (Analyst+) — listed first so LLM sees structured data before knowledge noise
+    mcp_chunks = await _call_mcp_tools(query, permissions)
+    all_chunks = mcp_chunks + chunks
+
     ev = activity(
         "retrieval_agent",
         "retrieved",
-        count=len(chunks),
-        namespaces_searched=state.get("access_level", 0) + 1,
+        count=len(all_chunks),
+        knowledge=len(chunks),
+        mcp=len(mcp_chunks),
     )
-    return {"retrieved": chunks, "activity": [ev]}
+    return {"retrieved": all_chunks, "activity": [ev]}
 
 
 # ----------------------------- RLM research agent -----------------------------
@@ -179,6 +318,7 @@ async def research_agent(state: AgentState) -> dict:
 
     # 1. Plan: gather candidates (root sees metadata/excerpts, not whole docs).
     activity("research_agent", "planning", topic=topic, document_type=doc_type)
+    activity("tool", "calling", tool="knowledge_search", query=query[:80], top_n=40)
     try:
         candidates = await knowledge_search(
             query=query,
@@ -190,12 +330,14 @@ async def research_agent(state: AgentState) -> dict:
     except Exception as exc:  # noqa: BLE001
         log.warning("rlm_candidates_failed", error=str(exc))
         candidates = []
+    activity("tool", "done", tool="knowledge_search", candidates=len(candidates))
 
     batch_size = s.rlm_batch_size
     batches = [candidates[i : i + batch_size] for i in range(0, len(candidates), batch_size)]
     batches = batches[: s.rlm_max_batches]
     plan = [{"batch": i, "size": len(b)} for i, b in enumerate(batches)]
-    activity("research_agent", "planned", batches=len(batches), candidates=len(candidates))
+    est_tokens = sum(len(c.get("text", "")) for c in candidates) // 4
+    activity("research_agent", "planned", batches=len(batches), candidates=len(candidates), est_tokens=est_tokens)
 
     # 2. Map: concurrent sub-agent extraction per batch.
     # ponytail: asyncio.gather fan-out instead of Send subgraphs — same depth-1
@@ -214,8 +356,10 @@ async def research_agent(state: AgentState) -> dict:
         "result = sorted(({'root_cause': k, 'count': v} for k, v in c.items()),"
         " key=lambda r: r['count'], reverse=True)\n"
     )
+    activity("tool", "calling", tool="python_analysis", operation="reduce", batches=len(batches))
     reduced = await run_analysis(reduce_code, extractions)
     ranked = reduced.get("result", []) if reduced.get("ok") else []
+    activity("tool", "done", tool="python_analysis", ok=reduced.get("ok"), recurring=len(ranked))
     activity("research_agent", "reduced", recurring=len(ranked), extracted=len(extractions))
 
     return {
@@ -243,7 +387,13 @@ async def hitl_approval(state: AgentState) -> dict:
     decision = interrupt({"action": _last_user_text(state), "requires": "admin_approval"})
     approved = bool(decision) and str(decision).lower() in ("approve", "yes", "true", "1")
     ev = activity("hitl_approval", "approved" if approved else "rejected")
-    return {"validation": {"authorized": approved}, "activity": [ev]}
+    if approved:
+        return {"validation": {"authorized": True}, "activity": [ev]}
+    return {
+        "answer": "Your request was reviewed and rejected. No further action will be taken.",
+        "validation": {"authorized": False},
+        "activity": [ev],
+    }
 
 
 # ----------------------------- response agent -----------------------------
@@ -292,6 +442,7 @@ async def response_agent(state: AgentState) -> dict:
 
     s = get_settings()
     intent = state.get("intent", "qa")
+    user_id = state.get("user_id", "")
     authorized = validation.get("authorized")
     answer = ""
     if s.llm_configured and (chunks or recurring or intent == "smalltalk" or (intent == "admin" and authorized)):
@@ -325,6 +476,11 @@ async def response_agent(state: AgentState) -> dict:
         )
         log.warning("ungrounded_citations", flags=cite.flags)
     activity("response_agent", "validated", grounded=cite.ok, citations=cite.flags)
+
+    # Long-term memory: persist this query topic for future sessions
+    await _write_user_topic(user_id, query[:100])
+    if user_id:
+        activity("memory", "saved", user=user_id, topic=query[:50])
 
     return {
         "answer": answer,

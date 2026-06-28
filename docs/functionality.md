@@ -26,14 +26,16 @@ each feature to the assignment requirements and evaluation criteria.
 - Conversation history / thread list (each thread has a title + summary).
 
 ### 1.3 Agent Activity Panel (transparency)
-Streams in real time, alongside the answer:
-- **Current agent state** and **active LangGraph node**.
-- **Tool calls** being executed (name + status).
-- **Retrieval status** (query, filters applied, #candidates, #after rerank).
-- **Memory updates** (checkpoint saved, long-term store writes).
-- **Validation results** (guardrail outcomes, citation/groundedness check).
-- **Final response generation**.
-- For RLM queries: plan steps, batch fan-out, and an **estimated cost** indicator.
+Streams in real time alongside the answer, with distinct icons per event category:
+- 🔧 **Tool calling** / ✅ **Tool done** / ❌ **Tool failed** — shown for `knowledge_search`, `employee_directory`, `service_catalog`, `incident_records`, `python_analysis`.
+- 🧠 **Memory loaded** — surfaces the user's recent query topics from previous sessions (long-term store).
+- 💾 **Memory saved** — confirms the current topic was persisted to the long-term store.
+- **Current agent state** and **active LangGraph node** (supervisor / retrieval_agent / research_agent / hitl_approval / response_agent).
+- **Retrieval status** (query, #knowledge candidates, #MCP results, total merged).
+- 🛡️ **Guardrail blocked** with category (`prompt_injection`, etc.).
+- ⏸️ **Approval required** when an admin action is paused for HITL.
+- **Validation results** (citation groundedness check).
+- For RLM queries: plan steps, batch fan-out, `est_tokens` cost indicator, and sub-researcher mapping.
 
 ### 1.4 Feedback loop
 - Thumbs up/down on each answer, persisted for answer-quality tracking (bonus feature).
@@ -79,15 +81,21 @@ exhaustion", "upstream gateway timeout", "expired TLS cert") with citations.
 | **Admin tools** | Sensitive/administrative actions (gated by HITL) | Administrator |
 
 **MCP server** exposes dummy enterprise data: **employee directory**, **service catalog**,
-**incident records** (transport `streamable-http`, consumed via `langchain-mcp-adapters`).
+**incident records** (transport `streamable-http`, consumed via `langchain-mcp-adapters` with
+direct-function fallback if the MCP protocol layer fails). MCP chunks are prepended to the
+Knowledge Search results so the LLM sees structured enterprise data first. Each MCP tool is
+keyword-gated (e.g. employee queries → `employee_directory`; SLA/gateway queries →
+`service_catalog`) to avoid unnecessary round-trips.
 
 ## 4. Memory
 
 - **Short-term (within session):** LangGraph `AsyncPostgresSaver` persists state per
   `thread_id` after every node — maintains user context, previous questions, and the
   running conversation. Survives multiple turns.
-- **Long-term (cross-session):** LangGraph Postgres `store` keeps user preferences/topics
-  keyed outside the thread (bonus feature).
+- **Long-term (cross-session):** LangGraph Postgres `store` keeps recent query topics per
+  user (up to 10, keyed outside the thread). Supervisor loads them at turn start (shown as
+  🧠 in activity panel); Response agent writes after each answered turn (💾). Verified
+  working with real Postgres store in production runs.
 - Large artifacts are referenced, not stored in state, to keep checkpoints lean.
 
 ## 5. Security & guardrails
@@ -156,10 +164,10 @@ exhaustion", "upstream gateway timeout", "expired TLS cert") with citations.
 
 ## 9. Bonus features included
 - Multi-agent collaboration with state-based handoffs and failure handling.
-- Human-in-the-loop approval node.
-- Reranking layer (Pinecone hosted reranker).
-- Long-term memory (Postgres store).
-- Feedback loop for answer quality.
+- Human-in-the-loop approval node (approve → LLM response; reject → explicit rejection message).
+- Reranking layer (Pinecone hosted reranker, `bge-reranker-v2-m3`).
+- Long-term memory (Postgres store) with supervisor read + response_agent write on every turn.
+- Feedback loop for answer quality (👍 / 👎 persisted to Postgres `feedback` table).
+- MCP enterprise data tools wired into Retrieval Agent with graceful fallback.
+- Parallel Pinecone namespace searches (asyncio.gather) with separate dense/sparse circuit breakers.
 - Containerized deployment artifact (Docker Compose).
-</CodeContent>
-<parameter name="EmptyFile">false

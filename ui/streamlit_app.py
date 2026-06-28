@@ -79,9 +79,27 @@ def _render_activity(box, events: list[dict]):
     lines = ["### Agent Activity"]
     for e in events:
         t = e.get("type")
-        if t == "activity":
+        node = e.get("node", "")
+        status = e.get("status", "")
+        if t == "activity" and node == "tool":
+            tool_name = e.get("tool", "")
+            if status == "calling":
+                via = " *(direct)*" if e.get("via") == "direct" else ""
+                lines.append(f"- 🔧 **{tool_name}**{via} · calling…")
+            elif status == "done":
+                extra = {k: v for k, v in e.items() if k not in ("type", "node", "status", "tool")}
+                lines.append(f"- ✅ **{tool_name}** · done {extra or ''}")
+            elif status == "failed":
+                lines.append(f"- ❌ **{tool_name}** · failed")
+        elif t == "activity" and node == "memory":
+            if status == "loaded":
+                topics = e.get("recent_topics", [])
+                lines.append(f"- 🧠 **memory** · loaded: {', '.join(str(tp) for tp in topics) or 'none'}")
+            elif status == "saved":
+                lines.append(f"- 💾 **memory** · saved: *{e.get('topic', '')[:50]}*")
+        elif t == "activity":
             extra = {k: v for k, v in e.items() if k not in ("type", "node", "status")}
-            lines.append(f"- **{e.get('node')}** · `{e.get('status')}` {extra or ''}")
+            lines.append(f"- **{node}** · `{status}` {extra or ''}")
         elif t == "guardrail":
             lines.append(f"- 🛡️ **guardrail** blocked: `{e.get('category')}`")
         elif t == "approval_required":

@@ -102,17 +102,22 @@ class PineconeRetriever:
         if flt:
             q["filter"] = flt
         res = index.search(namespace=namespace, query=q)
-        hits = res.get("result", {}).get("hits", []) if isinstance(res, dict) else res.result.hits
+        if isinstance(res, dict):
+            hits = res.get("result", {}).get("hits", []) or []
+        else:
+            result_obj = getattr(res, "result", None)
+            hits = getattr(result_obj, "hits", None) or []
         out = []
         for h in hits:
-            fields = h["fields"] if isinstance(h, dict) else h.fields
-            out.append(
-                {
-                    "chunk_id": h["_id"] if isinstance(h, dict) else h._id,
-                    "score": h["_score"] if isinstance(h, dict) else h._score,
-                    **fields,
-                }
-            )
+            if isinstance(h, dict):
+                chunk_id = h.get("_id") or h.get("id", "")
+                score = h.get("_score") or h.get("score", 0.0)
+                fields = h.get("fields") or {}
+            else:
+                chunk_id = getattr(h, "id", None) or getattr(h, "_id", "")
+                score = getattr(h, "score", None) or getattr(h, "_score", 0.0)
+                fields = getattr(h, "fields", None) or {}
+            out.append({"chunk_id": chunk_id, "score": score, **fields})
         return out
 
     @_dense_breaker
