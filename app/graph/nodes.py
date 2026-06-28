@@ -41,7 +41,7 @@ _MCP_TOOL_KEYWORDS: dict[str, list[str]] = {
         "service details", "which service", "checkout", "ledger", "fraud",
     ],
     "incident_records": [
-        "incident", "outage", "failure", "resolved", "sev", "inc-",
+        "incident", "outage", "resolved", "sev", "inc-",
         "root cause", "incident record", "find incident", "what happened",
     ],
 }
@@ -174,7 +174,8 @@ _QA_OVERRIDE_KEYWORDS = (
     "employee", "staff", "directory", "person", "who is", "find details",
     "tell me about", "details of", "profile of", "contact", "email of",
     "service catalog", "service details", "which service", "sla of",
-    "incident record", "find incident",
+    "incident record", "find incident", "inc-pay", "inc-infra", "inc-",
+    "incident details",
 )
 
 

@@ -95,13 +95,13 @@ _SERVICES = [
 ]
 _INCIDENTS = [
     {
-        "id": "INC-PAY-001", "service": "payment-gateway", "severity": "SEV2", "status": "resolved",
-        "title": "Payment gateway intermittent 502s",
-        "root_cause": "Upstream TLS certificate expired on load balancer",
-        "impact": "~12 min degraded throughput, ~1400 failed transactions",
-        "started_at": "2026-01-15T02:14Z", "resolved_at": "2026-01-15T02:26Z", "duration_min": 12,
-        "resolution": "Renewed TLS cert; automated cert rotation now in place",
-        "follow_up": "Add cert-expiry alerting (90d / 30d / 7d warnings)",
+        "id": "INC-PAY-001", "service": "checkout-api", "severity": "SEV2", "status": "resolved",
+        "title": "Payment failure on checkout-api (upstream gateway timeout)",
+        "root_cause": "Upstream gateway timeout causing payment processing failures",
+        "impact": "~19 min degraded payment throughput, ~4112 failed transactions",
+        "started_at": "2026-06-15T02:14Z", "resolved_at": "2026-06-15T02:33Z", "duration_min": 19,
+        "resolution": "Failover to standby checkout-api and remediation of the upstream gateway timeout",
+        "follow_up": "Add alerting and capacity headroom to prevent recurrence",
     },
     {
         "id": "INC-PAY-002", "service": "checkout-api", "severity": "SEV1", "status": "resolved",
@@ -132,29 +132,42 @@ _INCIDENTS = [
     },
 ]
 
-# Words shorter than 3 chars are likely stop words (of, a, is, in, …)
-_STOP_MIN_LEN = 3
+# Words shorter than 4 chars are likely stop words (of, a, is, in, the, and, …)
+_STOP_MIN_LEN = 4
 
 
-def _match(rows: list[dict], query: str) -> list[dict]:
-    """Match rows where ANY meaningful query word appears in ANY field value."""
+def _match(rows: list[dict], query: str, primary_fields: list[str] | None = None) -> list[dict]:
+    """Match rows where ANY meaningful query word appears in ANY field value.
+
+    If primary_fields is given, only those fields are searched (avoids false positives
+    from secondary fields like 'manager' matching another person's name).
+    """
     q = (query or "").strip().lower()
     if not q:
         return rows
     words = [w for w in q.split() if len(w) >= _STOP_MIN_LEN]
     if not words:
         return rows
+
+    def _values(r: dict) -> list:
+        if primary_fields:
+            return [r[k] for k in primary_fields if k in r]
+        return list(r.values())
+
     matched = [
         r for r in rows
-        if any(word in str(v).lower() for word in words for v in r.values())
+        if any(word in str(v).lower() for word in words for v in _values(r))
     ]
     return matched  # return empty list when nothing matches — caller should say "not found"
+
+
+_EMPLOYEE_PRIMARY = ["id", "name", "department", "role", "email", "slack"]
 
 
 @mcp.tool()
 def employee_directory(query: str = "") -> list[dict]:
     """Look up employees by name, department, or role."""
-    return _match(_EMPLOYEES, query)
+    return _match(_EMPLOYEES, query, primary_fields=_EMPLOYEE_PRIMARY)
 
 
 @mcp.tool()

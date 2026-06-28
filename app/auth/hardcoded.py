@@ -11,7 +11,7 @@ from app.rbac import Role
 
 # token -> User. access_level: 0 public, 1 internal, 2 confidential, 3 restricted.
 _USERS: dict[str, User] = {
-    "viewer": User.make("viewer", Role.VIEWER, departments=["payments"], access_level=1),
+    "viewer": User.make("viewer", Role.VIEWER, departments=["public"], access_level=1),
     "analyst": User.make(
         "analyst", Role.ANALYST, departments=["payments", "infra"], access_level=2
     ),

@@ -141,7 +141,9 @@ class PineconeRetriever:
     ) -> list[dict]:
         """Cascading hybrid retrieval with RBAC filters, then rerank to top_n."""
         flt: dict[str, Any] = {}
-        if departments:
+        # "public" is a wildcard tier — skip the department filter so public users
+        # see all documents within their access namespaces (public + internal).
+        if departments and "public" not in departments:
             flt["department"] = {"$in": departments}
         if document_type:
             flt["document_type"] = {"$eq": document_type}
