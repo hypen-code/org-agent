@@ -33,20 +33,23 @@ def login(token: str) -> dict | None:
     return None
 
 
-def stream_chat(message: str, thread_id: str, answer_box, activity_box):
-    """POST /chat and consume SSE, updating the answer and activity regions live."""
+def stream_chat(message: str, thread_id: str, answer_box, activity_box, endpoint: str = "/chat", payload_extra: dict | None = None):
+    """POST /chat (or /chat/resume) and consume SSE, updating the answer and activity regions live."""
     answer = ""
     events: list[dict] = []
-    payload = {"message": message, "thread_id": thread_id}
+    approval_required = False
+    payload = {"thread_id": thread_id, **(payload_extra or {})}
+    if endpoint == "/chat":
+        payload["message"] = message
     with httpx.stream(
-        "POST", f"{API}/chat", json=payload, headers=_headers(), timeout=120
+        "POST", f"{API}{endpoint}", json=payload, headers=_headers(), timeout=120
     ) as resp:
         if resp.status_code == 429:
             answer_box.error("Rate limit exceeded. Slow down and retry.")
-            return answer, events
+            return answer, events, False
         if resp.status_code != 200:
             answer_box.error(f"API error {resp.status_code}")
-            return answer, events
+            return answer, events, False
         for line in resp.iter_lines():
             if not line or not line.startswith("data:"):
                 continue
@@ -61,11 +64,15 @@ def stream_chat(message: str, thread_id: str, answer_box, activity_box):
             elif etype == "done":
                 answer = event.get("answer", answer) or answer
                 answer_box.markdown(answer)
+            elif etype == "approval_required":
+                approval_required = True
+                events.append(event)
+                _render_activity(activity_box, events)
             else:
                 events.append(event)
                 _render_activity(activity_box, events)
     answer_box.markdown(answer)
-    return answer, events
+    return answer, events, approval_required
 
 
 def _render_activity(box, events: list[dict]):
@@ -91,6 +98,8 @@ if "thread_id" not in st.session_state:
     st.session_state.thread_id = str(uuid.uuid4())
 if "history" not in st.session_state:
     st.session_state.history = []
+if "pending_approval" not in st.session_state:
+    st.session_state.pending_approval = False
 
 with st.sidebar:
     st.header("Login")
@@ -111,6 +120,7 @@ with st.sidebar:
     if st.button("New conversation"):
         st.session_state.thread_id = str(uuid.uuid4())
         st.session_state.history = []
+        st.session_state.pending_approval = False
 
 if not st.session_state.get("user"):
     st.info("Sign in from the sidebar to start. Demo tokens: viewer, analyst, admin.")
@@ -126,7 +136,32 @@ with chat_col:
 with activity_col:
     activity_box = st.empty()
 
-prompt = st.chat_input("Ask about incidents, runbooks, services…")
+if st.session_state.pending_approval:
+    with chat_col:
+        st.info("⏸️ An admin action requires your approval before proceeding.")
+        col_approve, col_reject, _ = st.columns([1, 1, 6])
+        if col_approve.button("✅ Approve", type="primary"):
+            st.session_state.pending_approval = False
+            with st.chat_message("assistant"):
+                answer_box = st.empty()
+                answer, events, _ = stream_chat(
+                    "", st.session_state.thread_id, answer_box, activity_box,
+                    endpoint="/chat/resume", payload_extra={"decision": "approve"}
+                )
+            st.session_state.history.append({"role": "assistant", "content": answer})
+            st.rerun()
+        if col_reject.button("❌ Reject"):
+            st.session_state.pending_approval = False
+            with st.chat_message("assistant"):
+                answer_box = st.empty()
+                answer, events, _ = stream_chat(
+                    "", st.session_state.thread_id, answer_box, activity_box,
+                    endpoint="/chat/resume", payload_extra={"decision": "reject"}
+                )
+            st.session_state.history.append({"role": "assistant", "content": answer})
+            st.rerun()
+
+prompt = st.chat_input("Ask about incidents, runbooks, services…", disabled=st.session_state.pending_approval)
 if prompt:
     with chat_col:
         with st.chat_message("user"):
@@ -134,9 +169,12 @@ if prompt:
         st.session_state.history.append({"role": "user", "content": prompt})
         with st.chat_message("assistant"):
             answer_box = st.empty()
-            answer, events = stream_chat(
+            answer, events, approval_required = stream_chat(
                 prompt, st.session_state.thread_id, answer_box, activity_box
             )
+        if approval_required:
+            st.session_state.pending_approval = True
+            st.rerun()
         st.session_state.history.append({"role": "assistant", "content": answer})
 
     col_up, col_down, _ = st.columns([1, 1, 6])

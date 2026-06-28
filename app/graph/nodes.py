@@ -274,20 +274,36 @@ def _offline_answer(query: str, chunks: list[dict], recurring: list[dict]) -> st
 async def response_agent(state: AgentState) -> dict:
     query = _last_user_text(state)
     chunks = state.get("retrieved", []) or []
-    recurring = (state.get("validation") or {}).get("recurring_root_causes", [])
+    validation = state.get("validation") or {}
+    recurring = validation.get("recurring_root_causes", [])
     activity("response_agent", "generating", citations_available=len(chunks))
 
+    # Preserve a pre-set denial answer from hitl_approval rather than overriding it.
+    if validation.get("authorized") is False and state.get("answer"):
+        answer = state["answer"]
+        token(answer)
+        activity("response_agent", "validated", grounded=True, citations=[])
+        return {
+            "answer": answer,
+            "validation": validation,
+            "messages": [AIMessage(content=answer)],
+            "activity": [],
+        }
+
     s = get_settings()
+    intent = state.get("intent", "qa")
+    authorized = validation.get("authorized")
     answer = ""
-    if s.llm_configured and (chunks or recurring):
+    if s.llm_configured and (chunks or recurring or intent == "smalltalk" or (intent == "admin" and authorized)):
         context = format_context(chunks)
         if recurring:
             context += "\n\nAggregated recurring root causes: " + json.dumps(recurring)
+        user_content = f"Context:\n{context}\n\nQuestion: {query}" if context else query
         try:
             async for piece in astream(
                 messages=[
                     {"role": "system", "content": _SYSTEM},
-                    {"role": "user", "content": f"Context:\n{context}\n\nQuestion: {query}"},
+                    {"role": "user", "content": user_content},
                 ]
             ):
                 answer += piece

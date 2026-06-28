@@ -96,9 +96,8 @@ class PineconeRetriever:
         self.sparse.upsert_records(namespace=namespace, records=records)
 
     # ---- query ----
-    @_dense_breaker
-    @retry(stop=stop_after_attempt(3), wait=wait_exponential(multiplier=0.3, max=3))
-    def _search_index(self, index, namespace: str, query: str, top_k: int, flt: dict | None):
+    def _query_index(self, index, namespace: str, query: str, top_k: int, flt: dict | None):
+        """Core index search logic (no decorators — wrapped separately per index type)."""
         q: dict[str, Any] = {"inputs": {"text": query}, "top_k": top_k}
         if flt:
             q["filter"] = flt
@@ -115,6 +114,16 @@ class PineconeRetriever:
                 }
             )
         return out
+
+    @_dense_breaker
+    @retry(stop=stop_after_attempt(3), wait=wait_exponential(multiplier=0.3, max=3))
+    def _search_dense(self, namespace: str, query: str, top_k: int, flt: dict | None):
+        return self._query_index(self.dense, namespace, query, top_k, flt)
+
+    @_sparse_breaker
+    @retry(stop=stop_after_attempt(3), wait=wait_exponential(multiplier=0.3, max=3))
+    def _search_sparse(self, namespace: str, query: str, top_k: int, flt: dict | None):
+        return self._query_index(self.sparse, namespace, query, top_k, flt)
 
     async def hybrid_search(
         self,
@@ -135,21 +144,29 @@ class PineconeRetriever:
         namespaces = namespaces_for(access_level)
         per_ns = max(5, top_k // max(1, len(namespaces)))
 
-        dense_hits: list[dict] = []
-        sparse_hits: list[dict] = []
-        for ns in namespaces:
+        async def _search_ns(ns: str) -> tuple[list[dict], list[dict]]:
+            d_hits: list[dict] = []
+            s_hits: list[dict] = []
             try:
-                dense_hits += await asyncio.to_thread(
-                    self._search_index, self.dense, ns, query, per_ns, flt or None
+                d_hits = await asyncio.to_thread(
+                    self._search_dense, ns, query, per_ns, flt or None
                 )
             except Exception as exc:  # noqa: BLE001 - degrade to sparse-only
                 log.warning("dense_search_failed", namespace=ns, error=str(exc))
             try:
-                sparse_hits += await asyncio.to_thread(
-                    self._search_index, self.sparse, ns, query, per_ns, flt or None
+                s_hits = await asyncio.to_thread(
+                    self._search_sparse, ns, query, per_ns, flt or None
                 )
             except Exception as exc:  # noqa: BLE001
                 log.warning("sparse_search_failed", namespace=ns, error=str(exc))
+            return d_hits, s_hits
+
+        ns_results = await asyncio.gather(*(_search_ns(ns) for ns in namespaces))
+        dense_hits: list[dict] = []
+        sparse_hits: list[dict] = []
+        for d_hits, s_hits in ns_results:
+            dense_hits += d_hits
+            sparse_hits += s_hits
 
         merged = _dedupe(dense_hits + sparse_hits)
         if not merged:
