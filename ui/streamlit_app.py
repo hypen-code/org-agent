@@ -118,6 +118,19 @@ if "history" not in st.session_state:
     st.session_state.history = []
 if "pending_approval" not in st.session_state:
     st.session_state.pending_approval = False
+if "memory_topics" not in st.session_state:
+    st.session_state.memory_topics = []
+
+
+def _fetch_memory(token: str) -> list[str]:
+    try:
+        r = httpx.get(f"{API}/memory", headers={"X-User-Token": token}, timeout=10)
+        if r.status_code == 200:
+            return r.json().get("recent_topics", [])
+    except httpx.HTTPError:
+        pass
+    return []
+
 
 with st.sidebar:
     st.header("Login")
@@ -125,9 +138,17 @@ with st.sidebar:
     if st.button("Sign in"):
         info = login(token)
         if info:
+            # Clear previous user's state when switching users
+            if token != st.session_state.token:
+                st.session_state.thread_id = str(uuid.uuid4())
+                st.session_state.history = []
+                st.session_state.pending_approval = False
             st.session_state.token = token
             st.session_state.user = info
+            # Load this user's long-term memory topics at login
+            st.session_state.memory_topics = _fetch_memory(token)
             st.success(f"{info['identity']} ({info['role']})")
+            st.rerun()
         else:
             st.error("Invalid token. Try viewer / analyst / admin.")
     if st.session_state.get("user"):
@@ -136,6 +157,8 @@ with st.sidebar:
         st.caption(f"Permissions: {', '.join(u['permissions'])}")
         st.caption(f"Departments: {', '.join(u['departments'])}")
         st.caption(f"Thread: `{st.session_state.thread_id[:8]}…`")
+        if st.session_state.memory_topics:
+            st.caption("🧠 Recent topics: " + " · ".join(st.session_state.memory_topics[:3]))
         if st.button("New conversation"):
             st.session_state.thread_id = str(uuid.uuid4())
             st.session_state.history = []
@@ -179,6 +202,13 @@ with chat_col:
 
 with activity_col:
     activity_box = st.empty()
+    # Show memory topics in activity panel at login (before any message is sent)
+    if st.session_state.memory_topics and not st.session_state.history:
+        _render_activity(activity_box, [{
+            "type": "activity", "node": "memory", "status": "loaded",
+            "user": st.session_state.get("user", {}).get("identity", ""),
+            "recent_topics": st.session_state.memory_topics,
+        }])
 
 if st.session_state.pending_approval:
     with chat_col:

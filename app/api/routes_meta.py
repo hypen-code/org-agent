@@ -1,4 +1,4 @@
-"""Meta endpoints: login info, thread list, feedback, health."""
+"""Meta endpoints: login info, thread list, feedback, health, memory."""
 from __future__ import annotations
 
 from fastapi import APIRouter, Depends
@@ -44,6 +44,18 @@ async def threads(user: User = Depends(get_current_user)) -> list[ThreadSummary]
         log.warning("threads_unavailable", error=str(exc))
         return []
     return [ThreadSummary(**{k: r.get(k) for k in ("thread_id", "title", "summary")}) for r in rows]
+
+
+@router.get("/memory")
+async def memory(user: User = Depends(get_current_user)) -> dict:
+    """Return the authenticated user's recent long-term memory topics."""
+    try:
+        from app.graph.nodes import _read_user_topics
+        topics = await _read_user_topics(user.identity)
+    except Exception as exc:  # noqa: BLE001
+        log.warning("memory_unavailable", error=str(exc))
+        topics = []
+    return {"user": user.identity, "recent_topics": topics}
 
 
 @router.post("/feedback")
